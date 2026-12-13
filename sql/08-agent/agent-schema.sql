@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS agent_proposal (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    proposal_no VARCHAR(48) NOT NULL,
+    container_no VARCHAR(24) NOT NULL,
+    driver_code VARCHAR(24) NOT NULL,
+    driver_name VARCHAR(64),
+    destination VARCHAR(128) NOT NULL,
+    consignee VARCHAR(128),
+    distance_km DECIMAL(8,2),
+    priority VARCHAR(16),
+    required_clearance DOUBLE,
+    estimated_charge DECIMAL(12,2),
+    currency VARCHAR(8),
+    status VARCHAR(16) NOT NULL,
+    mode VARCHAR(16) NOT NULL,
+    order_no VARCHAR(48),
+    created_at TIMESTAMP NULL,
+    decided_at TIMESTAMP NULL,
+    CONSTRAINT uk_agent_proposal_no UNIQUE (proposal_no)
+);

@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS billing_charge (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    charge_no VARCHAR(48) NOT NULL,
+    order_no VARCHAR(48) NOT NULL,
+    container_no VARCHAR(24) NOT NULL,
+    driver_code VARCHAR(24) NOT NULL,
+    distance_km DECIMAL(10,2) DEFAULT 0,
+    weight_kg INT DEFAULT 0,
+    base_fee DECIMAL(12,2) NOT NULL,
+    distance_fee DECIMAL(12,2) NOT NULL,
+    weight_surcharge DECIMAL(12,2) NOT NULL,
+    total_amount DECIMAL(12,2) NOT NULL,
+    currency VARCHAR(8) NOT NULL,
+    status VARCHAR(16) NOT NULL,
+    created_at TIMESTAMP NULL,
+    paid_at TIMESTAMP NULL,
+    voided_at TIMESTAMP NULL,
+    void_reason VARCHAR(200),
+    updated_at TIMESTAMP NULL,
+    CONSTRAINT uk_billing_charge_no UNIQUE (charge_no),
+    CONSTRAINT uk_billing_order_no UNIQUE (order_no)
+);
