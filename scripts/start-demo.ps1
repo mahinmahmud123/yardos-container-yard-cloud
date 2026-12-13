@@ -57,7 +57,8 @@ param(
     [ValidateSet('Lite', 'Demo', 'Core')]
     [string]$Mode = 'Core',
     [string[]]$Also = @(),
-    [switch]$WithSentinel
+    [switch]$WithSentinel,
+    [switch]$AllowLowMemory
 )
 
 $ErrorActionPreference = 'Stop'
@@ -127,7 +128,8 @@ $gateJvmArgs = @("-Dyard.mode=$Mode", "-Dyard.expected-services=$($expectedServi
 # Toolchain discovery
 # ---------------------------------------------------------------------------
 $javaExe = Resolve-JavaExe
-$mvnCmd = Resolve-MavenCmd
+$env:JAVA_HOME = Split-Path (Split-Path $javaExe -Parent) -Parent
+try { $mvnCmd = Resolve-MavenCmd } catch { $mvnCmd = $null }
 $nacosHome = Resolve-NacosHome
 $nacosStartup = if ($nacosHome) { Join-Path $nacosHome 'bin\startup.cmd' } else { $null }
 
@@ -431,7 +433,11 @@ if ($freeDiskGb -lt 5) {
     throw ("Only {0} GB free on C:. At least 5 GB is required before starting the stack." -f $freeDiskGb)
 }
 if ($freeRamGb -lt 1.2) {
-    throw ("Only {0} GB free RAM. At least 1.2 GB is required; stop other applications and retry." -f $freeRamGb)
+    if ($AllowLowMemory) {
+        Write-Host ("  warning: only {0} GB free RAM; starting anyway because -AllowLowMemory was set." -f $freeRamGb) -ForegroundColor Yellow
+    } else {
+        throw ("Only {0} GB free RAM. At least 1.2 GB is required; stop other applications and retry, or add -AllowLowMemory." -f $freeRamGb)
+    }
 }
 
 # ---------------------------------------------------------------------------
