@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS i18n_message (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    message_code VARCHAR(96) NOT NULL,
+    lang VARCHAR(16) NOT NULL,
+    template VARCHAR(600) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT uk_i18n_code_lang UNIQUE (message_code, lang)
+);

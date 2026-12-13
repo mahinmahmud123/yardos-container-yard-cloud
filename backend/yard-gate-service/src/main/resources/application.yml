@@ -1,0 +1,100 @@
+server:
+  port: 8081
+  shutdown: graceful
+
+spring:
+  application:
+    name: yard-gate-service
+  main:
+    web-application-type: reactive
+    allow-bean-definition-overriding: true
+  codec:
+    max-in-memory-size: 2MB
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
+        register-enabled: true
+    gateway:
+      discovery:
+        locator:
+          enabled: false
+      httpclient:
+        connect-timeout: 3000
+        response-timeout: 30s
+      default-filters:
+        - DedupeResponseHeader=Access-Control-Allow-Origin Access-Control-Allow-Credentials, RETAIN_FIRST
+      routes:
+        - id: yard-auth-service
+          uri: lb://yard-auth-service
+          predicates:
+            - Path=/api/auth/**
+        - id: yard-container-service
+          uri: lb://yard-container-service
+          predicates:
+            - Path=/api/containers/**
+        - id: yard-driver-service
+          uri: lb://yard-driver-service
+          predicates:
+            - Path=/api/drivers/**
+        - id: yard-dispatch-service
+          uri: lb://yard-dispatch-service
+          predicates:
+            - Path=/api/dispatch/**
+        - id: yard-billing-service
+          uri: lb://yard-billing-service
+          predicates:
+            - Path=/api/billing/**
+        - id: yard-customs-service
+          uri: lb://yard-customs-service
+          predicates:
+            - Path=/api/customs/**
+        - id: yard-ai-agent-service
+          uri: lb://yard-ai-agent-service
+          predicates:
+            - Path=/api/agent/**
+        - id: yard-audit-service
+          uri: lb://yard-audit-service
+          predicates:
+            - Path=/api/audit/**
+        - id: yard-i18n-service
+          uri: lb://yard-i18n-service
+          predicates:
+            - Path=/api/i18n/**
+        - id: yard-notification-service
+          uri: lb://yard-notification-service
+          predicates:
+            - Path=/api/notifications/**
+        - id: yard-dashboard-service
+          uri: lb://yard-dispatch-service
+          predicates:
+            - Path=/api/dashboard/**
+        - id: yard-governance-service
+          uri: lb://yard-dispatch-service
+          predicates:
+            - Path=/api/governance/**
+
+yard:
+  auth:
+    secret: ${YARD_JWT_SECRET:yard-container-yard-demo-secret-key-change-me-2026}
+    expiration-hours: 8
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway,metrics
+  endpoint:
+    health:
+      show-details: always
+    gateway:
+      enabled: true
+
+logging:
+  level:
+    root: INFO
+    com.isoftstone: INFO
+    org.springframework.cloud.gateway: INFO
+    com.alibaba.nacos: WARN
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"

@@ -1,0 +1,79 @@
+server:
+  port: 8080
+  shutdown: graceful
+  tomcat:
+    threads:
+      max: 20
+
+spring:
+  application:
+    name: yard-container-service
+  profiles:
+    active: ${YARD_DB_PROFILE:mysql}
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://${YARD_DB_HOST:127.0.0.1}:${YARD_DB_PORT:3306}/yard_container?useUnicode=true&characterEncoding=utf8&serverTimezone=UTC&useSSL=false&allowPublicKeyRetrieval=true
+    username: ${YARD_DB_USER:yard_app}
+    password: ${YARD_DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 3
+  h2:
+    console:
+      enabled: false
+      path: /h2-console
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/container-schema-mysql.sql
+      data-locations: classpath:db/container-data.sql
+      continue-on-error: false
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    default-property-inclusion: always
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
+        register-enabled: true
+      config:
+        server-addr: 127.0.0.1:8848
+        file-extension: yaml
+        group: DEFAULT_GROUP
+        refresh-enabled: true
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+      table-underline: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+yard:
+  config:
+    message: "Container yard operating normally - Nacos config hot refresh is live"
+    announcement: "Gate 3 closes at 22:00 for scheduled crane maintenance."
+    gate-fee: 48.00
+    min-clearance: 1.2
+    capacity: 1200
+    max-weight-kg: 34000
+
+logging:
+  level:
+    root: INFO
+    com.isoftstone: INFO
+    com.alibaba.nacos: WARN
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"

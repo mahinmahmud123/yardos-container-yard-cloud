@@ -1,0 +1,23 @@
+CREATE TABLE IF NOT EXISTS driver_info (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    driver_code VARCHAR(24) NOT NULL,
+    name VARCHAR(80) NOT NULL,
+    phone VARCHAR(32),
+    license_no VARCHAR(40),
+    license_class VARCHAR(12),
+    qualification_expiry DATE,
+    status VARCHAR(24) NOT NULL,
+    truck_plate VARCHAR(32),
+    truck_type VARCHAR(80),
+    max_loads INT DEFAULT 1,
+    active_loads INT DEFAULT 0,
+    rating DECIMAL(3,2) DEFAULT 5.00,
+    total_trips INT DEFAULT 0,
+    home_depot VARCHAR(80),
+    created_at TIMESTAMP NULL,
+    updated_at TIMESTAMP NULL,
+    version INT NOT NULL DEFAULT 0,
+    UNIQUE KEY uk_driver_code (driver_code),
+    KEY idx_driver_status (status),
+    KEY idx_driver_expiry (qualification_expiry)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;

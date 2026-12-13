@@ -1,0 +1,65 @@
+server:
+  port: 8085
+  shutdown: graceful
+  tomcat:
+    threads:
+      max: 20
+
+spring:
+  application:
+    name: yard-auth-service
+  profiles:
+    active: ${YARD_DB_PROFILE:mysql}
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://${YARD_DB_HOST:127.0.0.1}:${YARD_DB_PORT:3306}/yard_auth?useUnicode=true&characterEncoding=utf8&serverTimezone=UTC&useSSL=false&allowPublicKeyRetrieval=true
+    username: ${YARD_DB_USER:yard_app}
+    password: ${YARD_DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 3
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/auth-schema.sql
+      encoding: UTF-8
+      continue-on-error: false
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
+      config:
+        server-addr: 127.0.0.1:8848
+        file-extension: yaml
+        group: DEFAULT_GROUP
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+yard:
+  auth:
+    # Override with YARD_JWT_SECRET in production. Must be >= 32 bytes.
+    secret: ${YARD_JWT_SECRET:yard-container-yard-demo-secret-key-change-me-2026}
+    expiration-hours: 8
+
+logging:
+  level:
+    root: INFO
+    com.isoftstone: INFO
+    com.alibaba.nacos: WARN
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
