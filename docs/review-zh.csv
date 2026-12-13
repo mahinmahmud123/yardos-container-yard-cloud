@@ -1,0 +1,827 @@
+key,English,translation
+401WithoutTokenOptionsPassesProof,401 without token; OPTIONS passes,无令牌时返回 401；OPTIONS 请求放行
+acrossOrders,across {count} orders,共 {count} 个订单
+activeLoads,Active loads,当前载量
+activeLoadsClaimed,active loads claimed,已占用载量
+activeQps,Active · {qps} QPS,活跃 · {qps} QPS
+activeShift,Active shift,当值班次
+agentChatFailed,The agent call failed: {message},智能体调用失败：{message}
+agentChatHint,Tool calls are shown for every answer,每个回答都会显示工具调用
+agentChatTitle,Agent console,智能体控制台
+agentConfirm,Confirm dispatch,确认调度
+agentConfirmedToast,Order {orderNo} created,已创建订单 {orderNo}
+agentDecisionFailed,Decision failed: {message},操作失败：{message}
+agentEmpty,"Ask about the yard, drivers, customs or a charge estimate.",可以询问堆场、司机、海关或费用估算。
+agentFieldContainer,Container,集装箱
+agentFieldDestination,Destination,目的地
+agentFieldDistance,Distance,距离
+agentFieldDriver,Driver,司机
+agentFieldEstimate,Estimated charge,预计费用
+agentIntro,"Ask the dispatcher agent in your language. It reads live yard data through tools, proposes a dispatch, and waits for your confirmation before anything changes.",用你的语言向调度智能体提问。它通过工具读取实时堆场数据、生成调度建议，并在任何状态改变前等待你确认。
+agentKpiConfirmed,Confirmed,已确认
+agentKpiConfirmedHint,Approved by a human,人工批准
+agentKpiProposals,Proposals,建议数
+agentKpiProposalsHint,Stored agent proposals,已保存的智能体建议
+agentKpiTools,Tools,工具
+agentLoadFailed,Could not load the agent: {message},无法加载智能体：{message}
+agentMaxSteps,Max {steps} tool steps,最多 {steps} 个工具步骤
+agentModeLlm,LLM mode,大模型模式
+agentModeRuleBased,Rule-based mode,规则模式
+agentOrderNo,Order {orderNo},订单 {orderNo}
+agentPlaceholder,Ask the AI dispatcher…,向 AI 调度提问……
+agentPromptCustoms,Customs check,海关检查
+agentPromptDispatch,Propose a dispatch,生成调度建议
+agentPromptDrivers,Free drivers,空闲司机
+agentPromptSummary,Yard summary,堆场概况
+agentReject,Reject,拒绝
+agentRejectedToast,Proposal rejected,建议已拒绝
+agentReplyCharge,Estimated charge for {distanceKm} km: {amount} {currency}.,{distanceKm} 公里的预计费用：{amount} {currency}。
+agentReplyConfirmed,Dispatch confirmed. Order {orderNo} is live.,调度已确认，订单 {orderNo} 已生效。
+agentReplyContainerNotEligible,Container {containerNo} is {status} and cannot be dispatched.,集装箱 {containerNo} 处于 {status}，无法调度。
+agentReplyContainers,{count} containers match; {inYard} are in the yard.,匹配 {count} 个集装箱，其中 {inYard} 个在堆场。
+agentReplyCustoms,Customs for {containerNo}: {status} ({reasonCode}).,{containerNo} 的海关状态：{status}（{reasonCode}）。
+agentReplyCustomsBlocked,Container {containerNo} is blocked by customs: {status} ({reasonCode}).,集装箱 {containerNo} 被海关拦截：{status}（{reasonCode}）。
+agentReplyDrivers,{count} qualified drivers are free; best is {best}.,{count} 名合格司机空闲，最佳为 {best}。
+agentReplyNoContainer,No eligible container is in the yard right now.,当前没有符合条件的集装箱在堆场。
+agentReplyNoDriver,No qualified driver is free right now.,当前没有合格的空闲司机。
+agentReplyProposal,"Proposal ready: {containerNo} with {driverCode}, about {amount} {currency}. Confirm to dispatch.",建议已生成：{containerNo} 配 {driverCode}，约 {amount} {currency}。确认后才会调度。
+agentReplyRejected,Proposal {proposalNo} was rejected; nothing changed.,建议 {proposalNo} 已被拒绝，未做任何更改。
+agentReplySummary,"{containers} containers, {inYard} in yard, {drivers} drivers available.",共 {containers} 个集装箱，{inYard} 个在堆场，{drivers} 名司机可用。
+agentReplyToolFailed,Tool {tool} failed; try again.,工具 {tool} 调用失败，请重试。
+agentSend,Send,发送
+agentThinking,Agent is working…,智能体正在处理……
+agentToolCheckCustoms,Customs check,海关检查
+agentToolEstimateCharge,Charge estimate,费用估算
+agentToolGetYardSummary,Yard summary,堆场概况
+agentToolListContainers,List containers,集装箱列表
+agentToolListDrivers,Available drivers,可用司机
+agentToolProposeDispatch,Propose dispatch,生成调度建议
+agentToolsHint,Whitelisted reads plus one proposal tool,只读白名单工具加一个建议工具
+agentToolsTitle,Tool catalog,工具目录
+agentToolUnknown,Tool,工具
+aggregatedResponse,Aggregated response,聚合响应
+aggregatedResponseReturns,Aggregated response returns,聚合响应返回
+aggregatingLiveContainerAndDriverState,Aggregating live container and driver state…,正在聚合实时集装箱与司机状态…
+aggregationUnavailable,Aggregation unavailable,聚合不可用
+aiAgentRole,AI dispatch assistant,AI 调度助手
+all,All,全部
+allDeclaredLive,All {count} declared services live,声明的 {count} 个服务全部在线
+allFrontEndCallsPassThrough,All front-end calls pass through,所有前端调用均经过
+allOrders,All orders,全部订单
+allStatuses,All statuses,全部状态
+andRunTheProbe,) and run the probe.,）并运行探测。
+andSubmitAnyDispatchOrderWhileArmedThe,and submit any dispatch order while armed: the API returns,，并在故障注入期间提交任意调度订单：API 会返回
+andValidatedAtTheGateway,and validated at the gateway.,，并在网关处完成校验。
+announcement,Announcement,公告
+apiAuth,/api/auth/**,/api/auth/**
+apiGateway,API gateway,API 网关
+apply,Apply,应用
+architectureMap,Architecture map,架构图
+archLead,"{units} deployable units, one Nacos registry, an edge gateway and a verifiable closed-loop dispatch flow. Every box on this page maps to a running process.",{units} 个可部署单元、一个 Nacos 注册中心、一个边缘网关，以及一条可验证的闭环调度链路。本页每个方框都对应一个正在运行的进程。
+armedOutageReturns503Proof,Armed outage returns 503,注入故障后返回 503
+armFailure,Arm failure,注入故障
+atomicStateTransitions,Atomic state transitions,原子状态流转
+auditAction,Action,操作
+auditActor,Actor,操作人
+auditAppendOnly,"Append-only, port 8088",仅追加，端口 8088
+auditEmptyMessage,"Dispatch, billing, customs and agent actions appear here as soon as they happen.",调度、计费、报关和智能体的操作一经发生就会显示在这里。
+auditEmptyTitle,No audit events yet,暂无审计事件
+auditEntity,Entity,对象
+auditResult,Result,结果
+auditServiceRole,Append-only audit trail,仅追加审计追踪
+auditTime,Time,时间
+auditTrail,Audit trail,审计追踪
+auditTrailHint,"Latest {count} append-only events from dispatch, billing, customs and the agent",来自调度、计费、报关和智能体的最近 {count} 条仅追加事件
+auditUnavailable,Audit trail unavailable,审计追踪不可用
+authenticationRejected,Authentication rejected,认证被拒绝
+autoRefresh,Auto-refresh,自动刷新
+available,Available,可用
+avgRt,Avg RT,平均 RT
+avgRt2,Avg RT >,平均 RT >
+backToOperations,Back to operations,返回运营
+baseDistancePriority,base + distance + priority,基础 + 距离 + 优先级
+baseFee,Base fee,基础费用
+bay,Bay,贝位
+bayClearance,Bay {bay} · clearance {clearance} m,贝位 {bay} · 净距 {clearance} m
+berth7NingboBeilunYard,Berth 7 · Ningbo Beilun Yard,7 号泊位 · 宁波北仑堆场
+billingEmptyMessage,Create a dispatch order and its charge will appear here.,创建调度订单后，其费用将显示在这里。
+billingEmptyTitle,No charges yet,暂无费用
+billingFilter,Charge status,费用状态
+billingFilterAll,All charges,全部费用
+billingIntro,Every confirmed gate-out creates one charge. Cancelling an order voids its charge before the yard state is released.,每次确认出闸都会生成一笔费用。取消订单会在堆场状态释放前作废对应费用。
+billingKpiPaid,Paid,已支付
+billingKpiPending,Pending,待处理
+billingKpiTotal,Charges,费用
+billingKpiTotalHint,One charge per dispatch order,每个调度订单一笔费用
+billingKpiValue,Ledger value,台账金额
+billingKpiValueHint,{voided} voided charges,{voided} 笔已作废费用
+billingLedger,Charge ledger,费用台账
+billingLedgerHint,"Served by yard-billing-service on port {port}, one schema named yard_billing",由 yard-billing-service 在 {port} 端口提供，使用名为 yard_billing 的数据库
+billingLedgerRole,Billing ledger,计费台账
+billingLoadFailed,Could not load the billing ledger: {message},无法加载费用台账：{message}
+billingPay,Mark paid,标记已支付
+billingPayFailed,Could not mark the charge as paid: {message},无法将费用标记为已支付：{message}
+billingPaySuccess,Charge {chargeNo} marked as paid.,费用 {chargeNo} 已标记为已支付。
+billingRefresh,Refresh,刷新
+billingSearch,Search charges,搜索费用
+billingSearchPlaceholder,"Charge, order, container or driver",费用、订单、箱号或司机
+billingTableActions,Actions,操作
+billingTableCharge,Charge,费用
+billingTableContainer,Container,集装箱
+billingTableCreated,Created,创建时间
+billingTableDistance,Distance,距离
+billingTableDriver,Driver,司机
+billingTableOrder,Order,订单
+billingTableStatus,Status,状态
+billingTableTotal,Total,合计
+blocked,Blocked,已拦截
+blockedQps,blocked QPS,被拦截 QPS
+blockhandler,blockHandler →,blockHandler →
+blockQps,Block QPS,拦截 QPS
+both8080And8082SubscribeToTheSame,; both 8080 and 8082 subscribe to the same dataId.,；8080 与 8082 两个实例订阅同一个 dataId。
+browser,Browser,浏览器
+browserCallsGateway,Browser calls gateway,浏览器调用网关
+burstBlocked,{count} blocked · HTTP 429,{count} 个被拦截 · HTTP 429
+burstBlockedMessage,blockHandler returned HTTP 429 for the excess traffic in {elapsed} ms.,blockHandler 在 {elapsed} ms 内对超额流量返回 HTTP 429。
+burstBlockedTitle,{blocked}/{burst} requests blocked by Sentinel,Sentinel 拦截了 {blocked}/{burst} 个请求
+burstNotBlockedMessage,The rule may not be active yet. Refresh the Sentinel probe and try again.,规则可能尚未生效。请刷新 Sentinel 探测后重试。
+burstProbeConsignee,Sentinel benchmark,Sentinel 基准
+burstProbeDestination,Rate limit probe,限流探测
+burstProbeFailed,Burst probe failed,突发探测失败
+burstProbeReturns429Proof,Burst probe returns 429,突发探测返回 429
+burstReached,{count} reached business logic,{count} 个进入业务逻辑
+burstRequestsIntentionallyUseUnknownContainer,Burst requests intentionally use unknown container,突发请求故意使用不存在的箱号
+byLabel,by {user},由 {user}
+cacheDemoFailed,Cache demo failed,缓存演示失败
+cacheHitVsDatabaseRoundTrip,Cache hit versus database round trip,缓存命中与数据库往返对比
+cacheHitVsH2RoundTrip,Cache hit vs H2 round trip,缓存命中与 H2 往返对比
+cacheMessage,"{reads} reads: cold {cold} ms, warm {warm} ms, hit rate {rate}.",{reads} 次读取：冷读 {cold} ms，热读 {warm} ms，命中率 {rate}。
+cacheNoReads,No reads,暂无读取
+cacheReads,Reads,读取次数
+cacheStatsInstance,Cumulative per-instance stats · instance {port},按实例累计统计 · 实例 {port}
+caching,Caching,缓存
+caffeine,Caffeine,Caffeine
+caffeineCacheProbe,Caffeine cache probe,Caffeine 缓存探测
+caffeineSpringCacheCacheStatsExposedBy,Caffeine + Spring Cache · cache stats exposed by,Caffeine + Spring Cache · 缓存统计由以下端点暴露
+caffeineStatsArePerInstance,Caffeine statistics are per instance; run the probe on this instance to populate them.,Caffeine 统计按实例计算；在本实例运行探测即可填充数据。
+callee,Callee,被调用方
+caller,Caller,调用方
+calls,calls,次调用
+cancel,Cancel,取消
+cancelAndRelease,Cancel and release,取消并释放
+cancelDispatchOrder,Cancel dispatch order,取消调度订单
+cancellationReason,Cancellation reason,取消原因
+cancelled,Cancelled,已取消
+cancelledByOperator,Cancelled by operator,操作员取消
+cancellingWillReleaseTheDriversActiveLoadAnd,Cancelling will release the driver's active load and return the container from,取消后将释放司机的当前载量，并将集装箱从
+cancelOrder,Cancel order,取消订单
+capacity,Capacity,容量
+cbClosedFlowing,Closed · traffic flows,关闭 · 流量正常通行
+cbGuide,"Send six slow probes to open the breaker. Wait nine seconds, send one probe to pass through half-open. A fast probe closes it; a slow probe opens it again.",发送六次慢速探测使熔断器打开。等待九秒，再发送一次探测进入半开。快速探测会关闭熔断器；慢速探测会再次打开。
+cbHalfOpenProbing,Half-open · probing,半开 · 探测中
+cbOpenFailing,Open · failing fast,打开 · 快速失败
+chaosArmed,Chaos mode armed,混沌模式已开启
+chaosArmedMessage,The next dispatch request will hit the Sentinel fallback with HTTP 503.,下一次调度请求将命中 Sentinel 回退并返回 HTTP 503。
+chaosCleared,Chaos mode cleared,混沌模式已清除
+chaosClearedMessage,Dispatch orchestration is healthy again.,调度编排已恢复正常。
+chaosDefaultReason,Simulated downstream outage for the Sentinel fallback demo,为 Sentinel 回退演示模拟下游故障
+chaosToggleFailed,Chaos toggle failed,混沌开关切换失败
+chaosToggleInsideOrchestration,Chaos toggle inside orchestration,编排内部的混沌开关
+circuitBreakerProbeFailed,Circuit breaker probe failed,熔断器探测失败
+circuitbreakerprobeRtDegradationRule,circuitBreakerProbe · RT degradation rule,circuitBreakerProbe · RT 降级规则
+circuitBreakerReset,Circuit breaker reset,熔断器已重置
+circuitBreakerResetMessage,Rule reinstalled and state is CLOSED again.,规则已重新安装，状态再次变为 CLOSED。
+circuitBreakerStates,Circuit breaker states,熔断器状态
+clearance,Clearance,净距
+clearFailure,Clear failure,清除故障
+clickRowToDispatch,Click a row to dispatch,点击一行以调度
+clientSide,client-side,客户端
+close,Close,关闭
+closed,Closed,关闭
+closeDialog,Close dialog,关闭对话框
+closedLoopDispatch,Closed-loop dispatch,闭环调度
+closedLoopGateOutRecordsWithContainerAnd,Closed-loop gate-out records with container and driver service ports,闭环出闸记录，包含集装箱与司机的服务端口
+closedLoopOrchestrator,Closed-loop orchestrator,闭环编排器
+closingStep,Close step,关闭步骤
+closingStepMessage,Probe mode switched to normal so the half-open probe closes the breaker.,探测模式已切换为正常，使半开探测关闭熔断器。
+coldRead,Cold read,冷读
+coldVsWarmReadTimingsProof,Cold vs warm read timings,冷读与热读耗时对比
+commandEveryBox,Command every box.,掌控每个方框。
+communicationFlows,Communication flows,通信链路
+communicationHint,"Who calls whom, and over which transport. Dashboards and governance routes share the dispatch service.",谁调用谁，以及使用何种传输方式。看板与治理路由共享调度服务。
+compensatingTransaction,Compensating transaction,补偿事务
+compensationOverDistributedTransactions,Compensation over distributed transactions,以补偿替代分布式事务
+complete,Complete,完成
+completed,Completed,已完成
+completeOrder,Complete order,完成订单
+configAnnouncement,Yard density is stable. Use gate lanes 2 and 4 for outbound moves.,堆场密度稳定。出场作业请使用 2 号和 4 号闸道。
+configGateMessage,Gate 3 crane maintenance window moved to 23:00,3 号闸门吊机维护窗口调整至 23:00
+configRefresh,Config refresh,配置刷新
+configSnapshotRefreshed,Config snapshot refreshed,配置快照已刷新
+confirmed,Confirmed,已确认
+confirmGateOut,Confirm gate-out,确认出闸
+consignee,Consignee,收货人
+console,Console,控制台
+container,Container,集装箱
+containerDispatchedDriverOnTripOrderPersistedDetail,"Container → DISPATCHED, driver → ON_TRIP, order persisted in MySQL. Failures trigger compensation.",集装箱 → DISPATCHED，司机 → ON_TRIP，订单持久化到 MySQL。失败会触发补偿。
+containerDriverOrderStateInOneRequest,Container + driver + order state in one request,一次请求完成集装箱、司机与订单状态变更
+containerInstances,Container instances,集装箱服务实例
+containerNumber,Container number,箱号
+containerResultMeta,{size} · {type} · bay {bay},{size} · {type} · 贝位 {bay}
+containerRules,Container rules,集装箱规则
+containerRulesEnforced,Container rules enforced,集装箱规则已生效
+containerserviceportAlternates80808082Proof,containerServicePort alternates 8080 / 8082,containerServicePort 在 8080 / 8082 之间轮换
+containersShown,{shown} of {total} containers · MySQL 8,显示 {shown}/{total} 个集装箱 · MySQL 8
+containerYardControlTower,Container Yard Control Tower,集装箱堆场控制塔
+controlTower,Control Tower,控制塔
+corsPreflightAndJwtValidationAreEnforcedBy,. CORS preflight and JWT validation are enforced by the gateway.,。CORS 预检与 JWT 校验由网关强制执行。
+couldNotApplyRule,Could not apply rule,无法应用规则
+couldNotDisableRule,Could not disable rule,无法禁用规则
+couldNotReadTheLiveTopology,Could not read the live topology,无法读取实时拓扑
+couldNotSetProbeMode,Could not set probe mode,无法设置探测模式
+countdown,Wait,等待
+courseRubricCapabilitiesWhereTheyLiveAndHow,"Course rubric capabilities, where they live, and how to prove them in the demo",课程评分所考察的能力、所在位置，以及如何在演示中验证
+createAnOrderFromAnInYardContainer,Create an order from an in-yard container to exercise the cross-service flow.,使用在堆场集装箱创建订单，以体验跨服务流程。
+createAnother,Create another,再创建一个
+createdAtLabel,created {date},创建于 {date}
+createDispatchOrder,Create dispatch order,创建调度订单
+createdispatchorderQpsGate,createDispatchOrder · QPS gate,createDispatchOrder · QPS 阈值
+createTheFirstOrder,Create the first order,创建第一个订单
+crossServiceClosedLoop,Cross-service closed loop,跨服务闭环
+customerPostponedPickup,Customer postponed pickup,客户推迟提货
+customs,Customs,海关
+customsGateRole,Customs gate,海关关卡
+customsNotFiled,No customs filing,未申报
+dashboardAggregationFailed,Dashboard aggregation failed,看板聚合失败
+databaseOwnership,Database ownership,数据库归属
+databaseOwnershipHint,Every service owns one schema. Counts and sizes are read from the live MySQL catalog.,每个服务拥有一个数据库。表数量与大小实时读取自 MySQL 目录。
+databaseOwnershipSource,Source: information_schema.SCHEMATA and TABLES on 127.0.0.1:3306.,来源：127.0.0.1:3306 上的 information_schema.SCHEMATA 与 TABLES。
+declarativeRpc,Declarative RPC,声明式 RPC
+declaredVsLive,"{declared} declared, {stopped} stopped",声明 {declared} 个，停止 {stopped} 个
+degradation,Degradation,降级
+degradationFallback,Degradation fallback,降级回退
+demoAdministrator,Administrator,管理员
+demoCredentialsBelow,demo credentials below,下方演示凭证
+demoDutyOperator,Duty Operator,值班操作员
+demoOperators,Demo operators,演示操作员
+demoStateReset,Demo state reset,演示状态已重置
+demoStateResetMessage,Deleted {count} orders; containers and drivers restored.,已删除 {count} 个订单；集装箱与司机已恢复。
+demoYardSupervisor,Yard Supervisor,堆场主管
+dependsOn,Depends on,依赖
+deployableInventory,Deployable inventory,可部署单元清单
+destination,Destination,目的地
+discoveryClientReturnedNoServicesConfirmNacosIs,Discovery client returned no services. Confirm Nacos is running on 8848.,服务发现客户端未返回任何服务。请确认 Nacos 已在 8848 端口运行。
+dismissNotification,Dismiss notification,关闭通知
+dispatch,Dispatch,调度
+dispatchableCount,{count} dispatchable,{count} 个可调度
+dispatchChecksQualificationExpiryAndLoadCapacityDetail,"Dispatch checks qualification, expiry and load capacity, then atomically assigns the driver.",调度会校验资质、有效期与载量，然后以原子方式分配司机。
+dispatched,Dispatched,已调度
+dispatchedBoxes,Dispatched boxes,已调度集装箱
+dispatchFailed,Dispatch failed,调度失败
+dispatchOrderDetail,Dispatch order detail,调度订单详情
+dispatchOrders,Dispatch orders,调度订单
+dispatchPort,dispatch port,调度端口
+dispatchRejected,Dispatch rejected,调度被拒绝
+dispatchRequestLifecycle,Dispatch request lifecycle,调度请求生命周期
+dispatchRevenue,Dispatch revenue,调度收入
+dispatchUnrestricted,Dispatch traffic is unrestricted again.,调度流量已恢复不受限制。
+distance,Distance,距离
+distanceFee,Distance fee,距离费用
+distanceKm,Distance ({distance} km),距离（{distance} km）
+distanceValue,{distance} km,{distance} km
+domain,Domain,领域
+domainX2,Domain · x2,领域 · x2
+down,down,离线
+downstreamHealthy,Downstream healthy,下游健康
+downstreamHealthyHint,No forced failure is active,当前没有强制故障
+driver,Driver,司机
+driverCapacity,Driver capacity,司机载量
+driverEligibility,Driver eligibility,司机资质
+driverOption,{name} · {code} · {plate} · {loads}/{max} loads,{name} · {code} · {plate} · {loads}/{max} 载量
+driverReadiness,Driver readiness,司机就绪情况
+driverRoster,Driver roster,司机名册
+driversReadyOnTrip,{ready} ready · {onTrip} on trip,{ready} 人就绪 · {onTrip} 人在途
+driverTruck,Driver / truck,司机 / 卡车
+edge,Edge,边缘
+edgeGateway,Edge gateway,边缘网关
+edgeOrchestrationDomainServicesInfrastructure,Edge → orchestration → domain services → infrastructure,边缘 → 编排 → 领域服务 → 基础设施
+eGJiangsuLogisticsCo,e.g. Jiangsu Logistics Co.,例如 江苏物流有限公司
+eGSuzhouIndustrialPark,e.g. Suzhou Industrial Park,例如 苏州工业园区
+emptyMessage,Adjust the filters or refresh the dataset.,调整筛选条件或刷新数据集。
+emptyTitle,Nothing here yet,暂无内容
+enterControlTower,Enter control tower,进入控制塔
+entries,entries,条目
+errorAuthorizationRequired,A bearer token is required.,需要提供持有者令牌。
+errorBillingCheckFailed,Billing check failed: {reason},计费检查失败：{reason}
+errorChaosFallback,Dispatch orchestration is temporarily degraded. Try again when the chaos probe is off.,调度编排暂时降级。请关闭故障注入后重试。
+errorChargeChanged,Charge {chargeNo} changed concurrently. Refresh and retry.,费用 {chargeNo} 已被同时修改，请刷新后重试。
+errorChargeNotFound,Charge {chargeNo} was not found.,未找到费用 {chargeNo}。
+errorChargePaidCannotVoid,Charge {chargeNo} is already paid; a refund is required before voiding.,费用 {chargeNo} 已支付；作废前需要先退款。
+errorChargeVoidCannotPay,Charge {chargeNo} is void and cannot be paid.,费用 {chargeNo} 已作废，无法支付。
+errorContainerChanged,Container {containerNo} changed concurrently. Refresh and retry.,集装箱 {containerNo} 已被同时修改，请刷新后重试。
+errorContainerClearance,Yard clearance {actual} m is below the required {required} m.,堆场净空 {actual} m 低于要求的 {required} m。
+errorContainerExists,Container {containerNo} already exists.,集装箱 {containerNo} 已存在。
+errorContainerExpectedStatus,"Container {containerNo} is {status}, expected {expected}. Refresh and retry.",集装箱 {containerNo} 当前为 {status}，应为 {expected}。请刷新后重试。
+errorContainerIllegalTransition,Illegal container transition {from} → {to}.,非法的集装箱状态转换 {from} → {to}。
+errorContainerNotDispatchable,Container {containerNo} is {status} and cannot be dispatched.,集装箱 {containerNo} 当前为 {status}，无法调度。
+errorContainerNotFound,Container {containerNo} was not found.,未找到集装箱 {containerNo}。
+errorContainerNumberLength,Container number must be 6-20 characters.,集装箱号长度必须为 6-20 个字符。
+errorContainerOverweight,Cargo weight exceeds the container maximum gross weight.,货物重量超过集装箱最大毛重。
+errorContainerOverweightCheck,Cargo weight {weight} kg exceeds the maximum gross weight {max} kg.,货物重量 {weight} kg 超过最大毛重 {max} kg。
+errorContainerUnsupportedStatus,Unsupported container status: {status}.,不支持的集装箱状态：{status}。
+errorCustomsHold,Container {containerNo} is on customs HOLD and cannot be dispatched.,集装箱 {containerNo} 已被海关扣留，无法调度。
+errorCustomsInspection,Container {containerNo} is held for customs INSPECTION.,集装箱 {containerNo} 正在接受海关查验。
+errorDispatchChaos,Simulated mid-flow failure after driver claim: {reason},司机占用后模拟的中途故障：{reason}
+errorDispatchClaimFailed,Unable to claim driver capacity: {reason},无法占用司机容量：{reason}
+errorDriverActiveLoads,Driver {driverCode} still has {count} active loads and cannot change status.,司机 {driverCode} 仍有 {count} 个进行中的载运，无法更改状态。
+errorDriverAtLimit,Driver {driverCode} is at the active-load limit and cannot become available.,司机 {driverCode} 已达到当前载量上限，无法变为可用。
+errorDriverChanged,Driver {driverCode} changed concurrently. Refresh and retry.,司机 {driverCode} 已被同时修改，请刷新后重试。
+errorDriverLoadLimit,Driver {driverCode} has reached the active-load limit ({loads}).,司机 {driverCode} 已达到当前载量上限（{loads}）。
+errorDriverNotAvailable,Driver {driverCode} is {status}; only available drivers can be assigned.,司机 {driverCode} 当前为 {status}，只有可用司机才能被分配。
+errorDriverNotFound,Driver {driverCode} was not found.,未找到司机 {driverCode}。
+errorDriverOnTripAutomatic,ON_TRIP is set automatically when a dispatch order claims the driver.,调度订单占用司机时，ON_TRIP 会自动设置。
+errorDriverQualificationExpired,Driver {driverCode} has an expired qualification ({date}).,司机 {driverCode} 的资质已过期（{date}）。
+errorDriverUnsupportedStatus,Unsupported driver status: {status}.,不支持的司机状态：{status}。
+errorGatewayUnreachable,Cannot reach the API gateway at {baseUrl}. Check that the stack is running. ({message}),无法连接位于 {baseUrl} 的 API 网关。请确认服务栈正在运行。（{message}）
+errorInvalidCredentials,Invalid username or password,用户名或密码错误
+errorOperatorInactive,Operator account is {status}.,操作员账户状态为 {status}。
+errorOperatorMissing,This operator no longer exists.,该操作员已不存在。
+errorOrderNotCancellable,Only confirmed orders can be cancelled.,只有已确认的订单才能取消。
+errorOrderNotCompletable,Only confirmed orders can be completed.,只有已确认的订单才能完成。
+errorOrderNotFound,Dispatch order {orderNo} was not found.,未找到调度订单 {orderNo}。
+errorTokenInvalid,Your session has expired. Sign in again.,会话已过期，请重新登录。
+errorUnknown,Something went wrong. Try again.,出现错误，请重试。
+everyFrontEndCallEntersThrough8081And,Every front-end call enters through 8081 and is resolved with,所有前端调用都经 8081 进入，再借助以下协议解析：
+evictions,evictions,驱逐次数
+exceptions,Exceptions,异常
+exceptionstoignoreBizexceptionBusinessRejectionsKeep400404409,exceptionsToIgnore = BizException · business rejections keep 400/404/409 semantics.,exceptionsToIgnore = BizException · 业务拒绝仍保持 400/404/409 语义。
+expiredDaysAgo,Expired {days}d ago,已于 {days} 天前过期
+expiresInDays,Expires in {days}d,{days} 天后到期
+failFast,Fail fast,快速失败
+failuresFallBackWithoutChangingState,; failures fall back without changing state.,；失败时进入回退，且不改变状态。
+fallback,· fallback →,· 回退 →
+fee,Fee,费用
+fire12RequestBurst,Fire 12-request burst,发起 12 个请求的突发
+flowControl,Flow control,流控
+flowFallback,flow + fallback,流控 + 回退
+flowRuleDisabled,Flow rule disabled,流控规则已禁用
+gateFee,Gate fee,闸口费用
+gateOutCompleted,gate-out completed,出闸完成
+gateOutConfirmed,Gate-out confirmed,出闸已确认
+gateway,Gateway,网关
+gateway8081,Gateway 8081,网关 8081
+gatewayJwtCheck,Gateway JWT check,网关 JWT 校验
+gatewayRoutes,gateway routes,网关路由
+gatewayRoutingTable,Gateway routing table,网关路由表
+goodAfternoon,Good afternoon,下午好
+goodEvening,Good evening,晚上好
+goodMorning,Good morning,早上好
+governanceCapabilities,Governance capabilities,服务治理能力
+governanceCapabilityMatrix,Governance capability matrix,服务治理能力矩阵
+governanceIsAFirstClassApi,Governance is a first-class API,服务治理是一等 API
+governanceYouCanActuallySee,Governance you can actually see,看得见的服务治理
+govPartialUnavailable,Some governance endpoints are unavailable,部分服务治理端点不可用
+greetingOperator,"{greeting}, operator.",{greeting}，操作员。
+guarded,Guarded,已防护
+h2Mysql,MySQL 8,MySQL 8
+halfOpen,Half-open,半开
+hidePassword,Hide password,隐藏密码
+high120,High (+¥120),高（+¥120）
+hitRate,hit rate,命中率
+hitRateAcross,Hit rate across {count} reads,{count} 次读取的命中率
+hitsMisses,hits {hits} · misses {misses},命中 {hits} · 未命中 {misses}
+httpsCors,HTTPS / CORS,HTTPS / CORS
+i18nServiceRole,Message templates & translation,消息模板与翻译
+identity,Identity,身份
+identityProvider,Identity provider,身份提供方
+infraCaffeine,Caffeine,Caffeine
+infraLoadBalancer,LoadBalancer,LoadBalancer
+infraNacos,Nacos,Nacos
+infraSentinel,Sentinel,Sentinel
+inProcess,in-process,进程内
+instancePortLabel,· instance {port},· 实例 {port}
+instancesCount,{count} instances,{count} 个实例
+instancesUp,{count} up,{count} 个在线
+instanceWordMany,instances,个实例
+instanceWordOne,instance,个实例
+inventoryGateOutStateMachine,Inventory · gate-out state machine,库存 · 出闸状态机
+inYard,In yard,在堆场
+isolatedFrom,Isolated from,独立于
+jwtFilter,JWT filter,JWT 过滤器
+jwtInMemoryLocalstorage,JWT in memory + localStorage,JWT 存于内存 + localStorage
+jwtValidatedAtTheEdge,JWT validated at the edge,JWT 在边缘完成校验
+keepOrder,Keep order,保持订单
+km,km,km
+kpiActiveDispatch,Active dispatch,活跃调度
+kpiDispatchHint,{today} created today · {completed} completed,今日创建 {today} · 已完成 {completed}
+kpiDriversAvailable,Drivers available,可用司机
+kpiDriversHint,{onTrip} on trip · {expired} expired docs,在途 {onTrip} · 证件过期 {expired}
+kpiInventoryHint,{inYard} in yard · {capacity} capacity,在堆场 {inYard} · 容量 {capacity}
+kpiUtilizationHint,{dispatched} dispatched · {maintenance} in maintenance,已调度 {dispatched} · 维护中 {maintenance}
+kpiYardInventory,Yard inventory,堆场库存
+kpiYardUtilization,Yard utilization,堆场利用率
+language,Language,语言
+lastSync,Last sync,上次同步
+lbRoutesCount,{count} lb:// routes,{count} 条 lb:// 路由
+lbServiceDiscovery,lb:// service discovery,lb:// 服务发现
+library,Library,库
+liveControlPlane,Live control plane,实时控制平面
+liveDiscoveryViewFromNacosThrough,Live discovery view from Nacos through,来自 Nacos 的实时服务发现视图，经由
+liveInstanceListAboveProof,Live instance list above,上方的实时实例列表
+liveNacosInstanceCountsMergedWithDeclaredPorts,Live Nacos instance counts merged with declared ports,Nacos 实时实例数与声明的端口合并展示
+liveSnapshot,Live snapshot · instance {port},实时快照 · 实例 {port}
+liveYardFeed,LIVE YARD FEED,堆场实时动态
+liveYardOperations,Live yard operations,堆场实时运营
+liveYardState,Live yard state,堆场实时状态
+llmCardSubtitle,Test the dispatcher OpenAI-compatible provider; only the mode and model are shown,测试调度器的 OpenAI 兼容提供商，仅显示模式和模型
+llmCardTitle,LLM provider,LLM 提供商
+llmKeySet,API key configured,已配置 API 密钥
+llmModeLlm,LLM mode,LLM 模式
+llmModeRule,Rule-based mode,规则模式
+llmNeverKey,The API key is never exposed,API 密钥绝不外泄
+llmNoKey,No API key - rule-based,未配置 API 密钥 - 规则模式
+llmProviderHint,The key is read from YARD_LLM_API_KEY at runtime and is never returned by the API.,密钥在运行时从 YARD_LLM_API_KEY 读取，接口绝不返回密钥。
+llmTag,AI,AI
+llmTestButton,Test provider,测试提供商
+loadbalancer,LoadBalancer,LoadBalancer
+loadBalancing,Load balancing,负载均衡
+loading,Loading…,加载中…
+loginBcryptHs256,Login · BCrypt · HS256,登录 · BCrypt · HS256
+maintenance,Maintenance,维护
+markAllRead,Mark all read,全部标为已读
+maxWeight,max {weight},最大 {weight}
+message,Message,消息
+metres,metres,米
+microservices,Microservices,微服务
+min,Min,最小
+minClearance,Min clearance,最小净距
+mobileNavigation,Mobile navigation,移动端导航
+monitorContainerInventoryDriverReadinessAndTheGate,"Monitor container inventory, driver readiness and the gate-out pipeline. Every dispatch is a closed-loop request through the gateway.",监控集装箱库存、司机就绪情况与出闸流水线。每次调度都是经网关发起的闭环请求。
+moveEveryTruck,Move every truck.,调动每辆卡车。
+mysql8,MySQL 8,MySQL 8
+mysql8RunsOneSchemaPerServiceBody,"MySQL 8 runs one schema per service. Both container instances share yard_container, so round-robin load balancing stays observable instead of cosmetic.",MySQL 8 为每个服务运行一个数据库。两个集装箱实例共享 yard_container，因此轮询负载均衡始终保持可观测，而不只是形式上的。
+mysql8Yard,MySQL 8 · yard_*,MySQL 8 · yard_*
+mysqlAbortedConnects,Aborted connects,中止连接
+mysqlCheckedAt,Checked at,检查时间
+mysqlConnections,Connections,连接数
+mysqlDataSize,Data size,数据大小
+mysqlMonitoring,MySQL monitoring,MySQL 监控
+mysqlOwner,Owner,所属服务
+mysqlQuestions,Questions,查询总数
+mysqlRows,Rows (est.),行数（估算）
+mysqlRunningThreads,Running threads,活动线程
+mysqlSchemas,Schemas,数据库
+mysqlSlowQueries,Slow queries,慢查询
+mysqlSourceNote,"Source: VERSION(), SHOW GLOBAL STATUS and information_schema. Row counts are InnoDB estimates.",来源：VERSION()、SHOW GLOBAL STATUS 与 information_schema。行数为 InnoDB 估算值。
+mysqlSubtitle,Live server status and schema ownership,实时服务器状态与数据库归属
+mysqlTables,Tables,表
+mysqlUnavailable,MySQL telemetry is unavailable,MySQL 遥测不可用
+mysqlUptime,Uptime,运行时间
+mysqlVersion,Version,版本
+nacos,Nacos,Nacos
+nacos8848,Nacos 8848,Nacos 8848
+nacos8848RegistryHeartbeatImpl,Nacos 8848 registry + heartbeat,Nacos 8848 注册中心 + 心跳
+nacosConfigHotRefresh,Nacos config hot refresh,Nacos 配置热刷新
+nacosConfigRefreshscopeImpl,Nacos Config + @RefreshScope,Nacos Config + @RefreshScope
+nacosCoordinates,dataId {dataId} · group {group},dataId {dataId} · group {group}
+nacosPublishFailed,Nacos publish failed,Nacos 发布失败
+navAi,AI Dispatcher,AI 调度
+navArchitecture,Architecture,架构
+navBilling,Billing,计费
+navBillingCaption,Charges and settlement,费用与结算
+navGovernance,Governance Lab,治理实验室
+navLiveYard,Live yard,实时堆场
+navOperations,Operations,运营
+navServiceRegistry,Service registry,服务注册中心
+navSpringCloud,Spring Cloud,Spring Cloud
+newOrder,New order,新建订单
+noBooking,no booking,无订舱
+noContainersMatch,No containers match,没有匹配的集装箱
+noDispatchOrdersYet,No dispatch orders yet,暂无调度订单
+noDriversInThisState,No drivers in this state,此状态下没有司机
+noExpiry,No expiry,无到期时间
+noGovernanceSnapshot,No governance snapshot,暂无服务治理快照
+noInYardContainersAvailableCompleteOrCancel,No IN_YARD containers available. Complete or cancel an order first.,没有可用的 IN_YARD 集装箱。请先完成或取消一个订单。
+noNotifications,No notifications yet,暂无通知
+noQualifiedDriverCurrentlyHasCapacity,No qualified driver currently has capacity.,当前没有具备资质且仍有载量的司机。
+noRequestBlocked,No request was blocked,没有请求被拦截
+normal,Normal,正常
+normalMode,Normal,正常
+noRouteDefinitionsRead,No route definitions read,未读取到路由定义
+noServicesRegistered,No services registered,没有已注册的服务
+notDeployed,not deployed,未部署
+notificationAllRead,All caught up,全部已读
+notifications,Notifications,通知
+notificationServiceRole,Role-targeted notifications,按角色推送的通知
+notificationsUnavailable,Notifications unavailable,通知服务不可用
+notificationUnread,{count} unread,{count} 条未读
+noTransitions,"No transitions yet. Choose Slow, then send 6 probes.",暂无状态变迁。请选择“慢速”，然后发送 6 次探测。
+noTransitionsYetChooseSlowThenSend6,"No transitions yet. Choose Slow, then send 6 probes.",暂无状态变迁。请选择“慢速”，然后发送 6 次探测。
+observableGovernance,Observable governance,可观测的服务治理
+offDuty,Off duty,离岗
+oneClosedLoopWorkspaceForYardInventoryDriver,"One closed-loop workspace for yard inventory, driver readiness and gate-out dispatch —
+          orchestrated across Spring Cloud microservices with visible governance at every hop.","一个面向堆场库存、司机就绪与出闸调度的闭环工作台——
+          跨 Spring Cloud 微服务编排，每一跳的治理都清晰可见。"
+oneDispatchTouchesTwoServicesProof,One dispatch touches two services,一次调度涉及两个服务
+oneRequestSixServicesThreeGovernanceLayers,One request. Six services. Three governance layers.,一次请求，六个服务，三层治理。
+oneSchemaPerService,one schema per service,每个服务一个数据库
+onTrip,On trip,在途
+open,Open,开启
+openfeignClaimsDriver,OpenFeign claims driver,OpenFeign 占用司机载量
+openfeignResolvesInstancesThroughNacosAndSpringCloud,"; OpenFeign resolves instances through Nacos and Spring Cloud LoadBalancer;
+            Caffeine serves repeated reads; H2 persists the closed loop.","；OpenFeign 通过 Nacos 与 Spring Cloud LoadBalancer 解析实例；
+            Caffeine 承载重复读取；H2 持久化闭环状态。"
+openfeignResultUnwrappingImpl,OpenFeign + Result unwrapping,OpenFeign + Result 解包
+openfeignSentinelMysql,OpenFeign · Sentinel · MySQL,OpenFeign · Sentinel · MySQL
+openNavigation,Open navigation,打开导航
+operations,Operations,运营
+operator,operator,操作员
+operatorFallback,Operator,操作员
+operatorId,Operator ID,操作员 ID
+operatorRemarks,Operator remarks,操作员备注
+optional,optional,可选
+orchestration,Orchestration,编排
+order,Order,订单
+outageSimulated,Outage simulated,已模拟故障
+outageSimulatedHint,Dispatch fails into the fallback before any remote call,调度在任何远程调用前即进入回退
+ownerService,Owner service,所属服务
+pageAi,AI Dispatcher,AI 调度
+pageArchitecture,Architecture Map,架构图
+pageBilling,Billing Ledger,计费台账
+pageControlTower,Control Tower,控制塔
+pageGovernance,Governance Lab,治理实验室
+pageOperations,Live Operations,实时运营
+pageSignIn,Operator Sign-in,操作员登录
+partialGovernanceTelemetry,Partial governance telemetry,部分治理遥测
+passQps,pass QPS,通过 QPS
+passQps2,Pass QPS,通过 QPS
+password,Password,密码
+pickAnySeededContainerEG,Pick any seeded container (e.g.,任选一个已预置的箱号（例如
+port,Port,端口
+portContainer,container :{port},集装箱 :{port}
+portDispatch,dispatch :{port},调度 :{port}
+portDriver,driver :{port},司机 :{port}
+portLogisticsOperationsPlatform,Port & logistics operations platform,港口与物流运营平台
+ports,Ports,端口
+preFlightSummary,Pre-flight summary,预检摘要
+presentation,Presentation,展示
+priority,Priority,优先级
+prioritySuffix,{priority} priority,{priority} 优先级
+prioritySurcharge,Priority surcharge,优先级附加费
+probedAt,probed {time},探测于 {time}
+probeFailMessage,Each probe throws immediately to exercise the exception path.,每次探测都会立即抛错，以走异常路径。
+probeMode,Probe mode,探测模式
+probeModeLabel,· probe mode {mode},· 探测模式 {mode}
+probeModeSlow,Slow 300 ms,慢速 300 ms
+probeModeTitle,Probe mode: {mode},探测模式：{mode}
+probeNormalMessage,"Probes are fast again, so a half-open breaker can close.",探测已恢复正常速度，半开熔断器可以关闭。
+probePassed,Probe passed,探测通过
+probeRegistry,Probe registry,探测注册表
+probeRejected,Probe rejected,探测被拒绝
+probeSlowMessage,"Each probe now sleeps 300 ms, above the 150 ms rule.",每次探测现在会休眠 300 ms，高于 150 ms 阈值。
+probesPassed,{times} probes passed,{times} 次探测通过
+probesRejected,{blocked}/{times} probes rejected by the open breaker,{blocked}/{times} 次探测被打开的熔断器拒绝
+probeThrew,Probe threw,探测抛出异常
+productionDemo,PRODUCTION DEMO,生产级演示
+protocol,Protocol,协议
+protocolDiscovery,Nacos discovery,Nacos 服务发现
+protocolFeign,OpenFeign,OpenFeign
+protocolHttp,HTTP lb://,HTTP lb://
+protocolHttps,HTTPS,HTTPS
+protocolJdbc,JDBC,JDBC
+protocolSentinel,Sentinel,Sentinel
+publishAndWatchMessageChangeProof,Publish and watch message change,发布并观察消息变化
+publishedToNacos,Published to Nacos,已发布到 Nacos
+publishReturned,Publish returned {status},发布返回 {status}
+publishToDataidWatchBothInstancesReact,"Publish to dataId, watch both instances react",发布到 dataId，观察两个实例的响应
+publishToNacosRefresh,Publish to Nacos & refresh,发布到 Nacos 并刷新
+qualificationCapacity,Qualification · capacity,资质 · 载量
+qualifiedCount,{count} qualified,{count} 个合格
+rateLimitTheRealDispatchFlowTriggerA,"Rate-limit the real dispatch flow, trigger a fallback, inspect Caffeine cache hits and push a Nacos config change — all without restarting a single service.",对真实调度链路限流、触发回退、查看 Caffeine 缓存命中，并推送 Nacos 配置变更——全程无需重启任何服务。
+reactiveEdgeServletCore,"Reactive edge, servlet core",响应式边缘，Servlet 内核
+realH2PersistenceWithAutomaticSeedData,Real MySQL 8 persistence with automatic seed data,真实的 MySQL 8 持久化，并自动生成种子数据
+reason,Reason,原因
+reasonInjected,Reason injected,注入原因
+refresh,Refresh,刷新
+refreshScopeMessage,@RefreshScope proxy received the Nacos push.,@RefreshScope 代理已收到 Nacos 推送。
+registered,registered,已注册
+registeredInstances,registered instances,已注册实例
+registryConfig,registry + config,注册中心 + 配置
+registryViewUnavailable,Registry view unavailable,服务注册中心视图不可用
+removeRule,Remove rule,移除规则
+repeatTheProbeToSeeTheReadStay,".
+              Repeat the probe to see the read stay warm on the same instance through","。
+              再次运行探测，可看到同一实例上的读取通过以下方式保持热态"
+reProbeStack,Re-probe stack,重新探测技术栈
+requiredClearance,Required clearance,所需净距
+reserved,Reserved,已预留
+reset,Reset,重置
+resetDemoData,Reset demo data,重置演示数据
+resetFailed,Reset failed,重置失败
+resource,Resource,资源
+resourceLabel,Resource,资源
+retry,Retry,重试
+role,Role,角色
+roleAdmin,Administrator,管理员
+roleOperations,Operations,运营
+roleOperator,Operator,操作员
+roleSupervisor,Supervisor,主管
+roundRobin,round-robin,轮询
+roundTrip,{elapsed} ms round trip,{elapsed} ms 往返
+route,Route,路由
+routeMeta,{consignee} · {distance} km,{consignee} · {distance} km
+routesCount,{count} routes,{count} 条路由
+routeSuffix,route,路由
+ruleAppliedLive,Rule applied live to createDispatchOrder. No restart required.,规则已实时应用到 createDispatchOrder，无需重启。
+ruleAvgRt,Avg RT >,平均 RT >
+ruleChangesAreInMemoryAndInstant,· rule changes are in-memory and instant.,· 规则变更在内存中即时生效。
+ruleDisabled,Rule disabled,规则已禁用
+ruleMinCalls,Min,最小
+ruleOpen,Open,熔断窗口
+ruleSlowRatio,Slow ratio ≥,慢调用比例 ≥
+runProbe,Run probe,运行探测
+runtimeChain,Runtime chain,运行时链路
+runtimeTopology,Runtime topology,运行时拓扑
+schema,Schema,数据库
+sealCheckEscortRequirementGateLane,"Seal check, escort requirement, gate lane…",铅封检查、押运要求、闸道…
+searchContainerBayOwner,"Search container, bay, owner…",搜索箱号、贝位、货主…
+secondsShort,s,秒
+secureOperatorChannel,Secure operator channel,安全操作员通道
+selectAContainerToSeeWeightAndClearance,Select a container to see weight and clearance checks.,选择集装箱以查看重量与净距校验。
+selectADriverToSeeQualificationAndLoad,Select a driver to see qualification and load capacity.,选择司机以查看资质与载量。
+selectAnAvailableDriver,Select an available driver,选择可用司机
+selectAnInYardContainer,Select an in-yard container,选择一个在堆场集装箱
+send1Probe,Send 1 probe,发送 1 次探测
+send6Probes,Send 6 probes,发送 6 次探测
+sendOneProbe,Send 1 probe,发送 1 次探测
+sendSixProbes,Send 6 probes,发送 6 次探测
+sentinel,Sentinel,Sentinel
+sentinelFallbackChaosToggleImpl,Sentinel fallback + chaos toggle,Sentinel 回退 + 混沌开关
+sentinelFlowControl,Sentinel flow control,Sentinel 流控
+sentinelGuards,Sentinel guards,Sentinel 防护
+sentinelNacosCacheAndLoadBalancerProbes,"Sentinel, Nacos, cache and load-balancer probes",Sentinel、Nacos、缓存与负载均衡探测
+sentinelProbeFailed,Sentinel probe failed,Sentinel 探测失败
+sentinelProtects,Sentinel protects,Sentinel 保护
+sentinelQpsSet,Sentinel QPS set to {qps},Sentinel QPS 已设为 {qps}
+sentinelRuleRemoved,Sentinel rule removed,Sentinel 规则已移除
+sentinelRulesChaosInjectionCacheStatisticsAndBody,"Sentinel rules, chaos injection, cache statistics and Nacos publishing are exposed as endpoints, so the defense demo is reproducible, not a slide deck claim.",Sentinel 规则、混沌注入、缓存统计与 Nacos 发布都以端点形式暴露，因此防护演示可复现，而不是幻灯片上的空话。
+sentinelSentinelresourceQpsRuleImpl,Sentinel @SentinelResource QPS rule,Sentinel @SentinelResource QPS 规则
+servedByContainerInstance,Served by container instance,由集装箱实例提供服务
+service,Service,服务
+serviceDiscovery,Service discovery,服务发现
+serviceFeePreview,Service fee preview,服务费用预览
+serviceKind,service,服务
+serviceRegistryGatewayRoutes,Service registry & gateway routes,服务注册中心与网关路由
+serviceRouting,Service routing,服务路由
+servicesCount,{count} services,{count} 个服务
+servicesLiveCount,{count} services live,{count} 个服务在线
+session,Session,会话
+sharedInfrastructure,shared infrastructure,共享基础设施
+sharedLibraryResultJwtDtosExceptionHandler,"Shared library · Result, JWT, DTOs, exception handler",共享库 · Result、JWT、DTO、异常处理器
+shiftADay,Shift A · Day,A 班 · 白班
+showPassword,Show password,显示密码
+signInFailed,Sign-in failed,登录失败
+signInToTheControlTowerYourJwt,Sign in to the control tower. Your JWT is issued by,登录控制塔。您的 JWT 由
+signOut,Sign out,退出登录
+slow300,Slow 300 ms,慢速 300 ms
+slow300Ms,Slow 300 ms,慢速 300 ms
+slowRatio,Slow ratio ≥,慢调用比例 ≥
+solidArrowsSynchronousCallDashedSharedDependency,solid arrows = synchronous call · dashed = shared dependency,实线箭头 = 同步调用 · 虚线 = 共享依赖
+soNoYardStateIsConsumedWhileThe,", so no yard state is consumed while the flow rule is exercised.",，因此在触发流控规则期间不会消耗任何堆场状态。
+soThe429And503DemosKeepTheir,", so the 429 and 503 demos keep their behaviour. After the 8 s window the next call shows HALF_OPEN.",，因此 429 与 503 演示保持原有行为。8 秒窗口结束后，下一次调用会显示 HALF_OPEN。
+spec,Spec,规格
+specDry,Dry,干货
+specFlatRack,Flat rack,框架
+specOpenTop,Open top,开顶
+specReefer,Reefer,冷藏
+specTank,Tank,罐式
+springCache,Spring Cache,Spring Cache
+springCacheCaffeineImpl,Spring Cache + Caffeine,Spring Cache + Caffeine
+springCloudCapabilityLab,Spring Cloud capability lab,Spring Cloud 能力实验室
+springCloudGatewayJwtGlobalfilterImpl,"Spring Cloud Gateway, JWT GlobalFilter",Spring Cloud Gateway，JWT GlobalFilter
+springCloudGatewayRunsOnWebfluxAndBody,"Spring Cloud Gateway runs on WebFlux and validates JWTs without a shared session, while business services stay on Spring MVC for familiar MyBatis-Plus transactions.",Spring Cloud Gateway 运行在 WebFlux 上，无需共享会话即可校验 JWT；业务服务则继续使用 Spring MVC，以保留熟悉的 MyBatis-Plus 事务。
+springCloudGatewayWebflux,Spring Cloud Gateway · WebFlux,Spring Cloud Gateway · WebFlux
+springCloudLoadbalancerLbRoutesImpl,"Spring Cloud LoadBalancer, lb:// routes",Spring Cloud LoadBalancer，lb:// 路由
+state,State,状态
+stateBlocked,state {state} · {blocked}/{total} blocked,状态 {state} · {blocked}/{total} 个被拦截
+stateless,Stateless,无状态
+statelessHs256VerificationIdentityForwardedAsXDetail,"Stateless HS256 verification, identity forwarded as X-User-* headers. OPTIONS is never blocked.",无状态 HS256 校验，身份通过 X-User-* 请求头转发。OPTIONS 永远不会被拦截。
+stateNow,State is now {state}.,当前状态为 {state}。
+stateTransitionsCommit,State transitions commit,状态流转提交
+status,Status,状态
+statusAvailable,Available,可用
+statusCancelled,Cancelled,已取消
+statusCleared,Cleared,已放行
+statusCompleted,Completed,已完成
+statusConfirmed,Confirmed,已确认
+statusDispatched,Dispatched,已调度
+statusHold,On hold,暂扣
+statusInspection,Inspection,查验中
+statusInYard,In yard,在堆场
+statusMaintenance,Maintenance,维护中
+statusMaxWeightAndClearanceAreValidatedDetail,"Status, max weight and clearance are validated before the box leaves IN_YARD.",集装箱离开 IN_YARD 之前，会校验状态、最大重量与净距。
+statusOffDuty,Off duty,离岗
+statusOnTrip,On trip,在途
+statusPaid,Paid,已支付
+statusPending,Pending,待处理
+statusProposed,Proposed,待确认
+statusRejected,Rejected,已拒绝
+statusReserved,Reserved,已预留
+statusSuspended,Suspended,已暂停
+statusUnknown,Unknown,未知
+statusUp,Up,在线
+statusVoid,Void,已作废
+suspended,Suspended,已暂停
+switchTheRosterFilterToSeeTheFull,Switch the roster filter to see the full crew.,切换名册筛选条件以查看全部人员。
+syncCall,Synchronous call,同步调用
+systemDesignC4Inspired,System design · C4-inspired,系统设计 · 借鉴 C4
+tagBusiness,Business,业务
+tagConfig,Config,配置
+tagDegradeRule,Degrade rule,熔断规则
+tagFallback,Fallback,回退
+tagFeign,Feign,Feign
+tagFlowRule,Flow rule,流控规则
+tagGateway,Gateway,网关
+tagMysql,MySQL 8,MySQL 8
+tagObservability,Observability,可观测性
+tagSecurity,Security,安全
+tagSpringCache,Spring Cache,Spring 缓存
+tapToFill,tap to fill,点击填充
+targetQps,Target QPS,目标 QPS
+techAgent,OpenFeign · OpenAI-compatible,OpenFeign · OpenAI 兼容
+techAuditTrail,OpenFeign · MySQL 8 · best effort,OpenFeign · MySQL 8 · 尽力而为
+techCustomsGate,OpenFeign · MySQL 8,OpenFeign · MySQL 8
+techI18n,MySQL 8 · Caffeine · plain HTTP LLM,MySQL 8 · Caffeine · 纯 HTTP LLM
+techJwtBcrypt,JWT · BCrypt,JWT · BCrypt
+techMybatisCaffeine,MyBatis-Plus · MySQL 8 · Caffeine,MyBatis-Plus · MySQL 8 · Caffeine
+techNotification,OpenFeign · MySQL 8 · i18n rendering,OpenFeign · MySQL 8 · i18n 渲染
+techOpenfeignMysql,OpenFeign · MySQL 8,OpenFeign · MySQL 8
+techOpenfeignSentinel,OpenFeign · Sentinel,OpenFeign · Sentinel
+techSpringCloudGateway,Spring Cloud Gateway,Spring Cloud Gateway
+theDispatchOrchestratorClaimsDriverCapacityFirstBody,"The dispatch orchestrator claims driver capacity first, gates the container second, and releases remote state if persistence fails — a pragmatic saga.",调度编排器先占用司机载量，再校验集装箱，若持久化失败则释放远程状态——一个务实的 Saga。
+theFallbackMessageConfirmsNoOrderWasCreated,",
+              the fallback message confirms no order was created, and container/driver state stays untouched.",，回退消息会确认未创建任何订单，集装箱与司机状态保持不变。
+theGatewayAnsweredButTheRegistryReturnedNo,"The gateway answered, but the registry returned no services. Start the stack and probe again.",网关已响应，但注册中心未返回任何服务。请启动技术栈后重新探测。
+theGatewayIsReachableButTheRouteLocator,The gateway is reachable but the route locator returned nothing. Check,网关可达，但路由定位器未返回任何内容。请检查
+theResultCarriesTheServingPortsOfDetail,The result carries the serving ports of all three services for verifiable load balancing.,结果会包含全部三个服务的实际服务端口，便于验证负载均衡。
+theServicesAnsweredWithAnEmptyPayloadProbe,The services answered with an empty payload. Probe the stack again.,服务返回了空负载。请重新探测技术栈。
+throttleTo1Qps,Throttle to 1 QPS,限流至 1 QPS
+throughOpenfeignCompensationCalls,through OpenFeign compensation calls.,通过 OpenFeign 补偿调用完成。
+to,to,至
+toastCancellationRejected,Cancellation rejected,取消失败
+toastCompletionRejected,Completion rejected,完成失败
+toastDispatchConfirmed,Dispatch {orderNo} confirmed,调度 {orderNo} 已确认
+toastDispatchConfirmedMessage,Container {containerNo} → driver {driver} · {elapsed} ms,集装箱 {containerNo} → 司机 {driver} · {elapsed} ms
+toastLiveDetailUnavailable,Live detail unavailable,实时详情不可用
+toastOrderCancelled,Order cancelled,订单已取消
+toastOrderCancelledMessage,Container returned to yard and driver released.,集装箱已退回堆场，司机已释放。
+toastOrderCompleted,Order {orderNo} completed,订单 {orderNo} 已完成
+toastOrderCompletedMessage,Driver capacity released back to the pool.,司机载量已释放回资源池。
+toastPartialRefresh,Partial data refresh,部分数据刷新
+toastPartialRefreshMessage,{count} service response(s) failed. Retry once the stack is healthy.,{count} 个服务响应失败。待技术栈恢复后重试。
+total,Total,合计
+totalRequests,Total requests,请求总数
+transitionLog,Transition log,状态变迁日志
+translateButton,Translate,翻译
+translateCached,cached,已缓存
+translateCacheStats,{messages} templates · {cached} cached translations,{messages} 条模板 · {cached} 条已缓存译文
+translateCardSubtitle,"Plain-HTTP LLM call, cached by text hash and target language",纯 HTTP LLM 调用，按文本哈希和目标语言缓存
+translateCardTitle,Translate a sentence,翻译一句话
+translateFallback,LLM unavailable — the original text was returned.,LLM 不可用——已返回原文。
+translateInputLabel,Sentence,句子
+translateLlmMode,Translated by the language model,由语言模型翻译
+translateOriginal,Original,原文
+translateOutput,Translation,译文
+translateSampleText,The crane will move the container to bay 7 at 22:00.,起重机将在 22:00 把集装箱移到 7 号贝位。
+translateTag,i18n,国际化
+translateTargetLabel,Target language,目标语言
+translateUnavailable,Translation service unavailable: {message},翻译服务不可用：{message}
+tryADifferentStatusClearTheSearchOr,"Try a different status, clear the search, or refresh the yard dataset.",请尝试其他状态、清除搜索条件，或刷新堆场数据集。
+twoContainerInstancesOneDatabase,"Two container instances, one database",两个集装箱实例，一个数据库
+unifiedGateway,Unified gateway,统一网关
+unitsCount,{count} units,{count} 个单元
+urgent180,Urgent (+¥180),加急（+¥180）
+utf8mb4IdempotentSeed,"utf8mb4, idempotent seed",utf8mb4，幂等种子数据
+v100,v1.0.0,v1.0.0
+validUntil,Valid until {date},有效期至 {date}
+view,View →,查看 →
+vue3SpaSendsAuthorizationBearerJwtDetail,Vue 3 SPA sends Authorization: Bearer <JWT> to 127.0.0.1:8081.,Vue 3 SPA 将 Authorization: Bearer <JWT> 发送到 127.0.0.1:8081。
+vue3ViteHashRouter,Vue 3 · Vite · hash router,Vue 3 · Vite · 哈希路由
+waitAndProbe,Wait 9 s and probe,等待 9 秒后探测
+warmRead,Warm read,热读
+weight,Weight,重量
+welcomeAboard,"Welcome aboard, {name}",欢迎加入，{name}
+welcomeMessage,JWT issued by {issuer}. Routing through gateway 8081.,JWT 由 {issuer} 签发。流量经网关 8081 路由。
+whatHappensAfterYouPressConfirmGateOut,"What happens after you press ""Confirm gate-out""",按下“确认出闸”后会发生什么
+yardAuthService,yard-auth-service,yard-auth-service
+yardCloud,yard-cloud,yard-cloud
+yardCommonIsALibrary,"yard-common is a library, not a deployable",yard-common 是库，不是可部署单元
+yardContainerService,yard-container-service,yard-container-service
+yardDensityUnderControlTwoBerthWindowsOpen,Yard density under control. Two berth windows open.,堆场密度已受控。两个泊位窗口已开放。
+yardDispatchService,yard-dispatch-service,yard-dispatch-service
+yardDriverService,yard-driver-service,yard-driver-service
+yardFallback,Yard,堆场
+yardGateService,yard-gate-service,yard-gate-service
+yardInventory,Yard inventory,堆场库存
+yardosControlTower,YARDOS Control Tower,YARDOS 控制塔
+yardruntimeconfigIs,YardRuntimeConfig is,YardRuntimeConfig 已应用

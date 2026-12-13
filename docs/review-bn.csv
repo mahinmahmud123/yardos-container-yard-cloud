@@ -1,0 +1,828 @@
+key,English,translation
+401WithoutTokenOptionsPassesProof,401 without token; OPTIONS passes,টোকেন ছাড়া 401; OPTIONS পাস করে
+acrossOrders,across {count} orders,{count}টি অর্ডার জুড়ে
+activeLoads,Active loads,সক্রিয় লোড
+activeLoadsClaimed,active loads claimed,সক্রিয় লোড দাবি করা হয়েছে
+activeQps,Active · {qps} QPS,সক্রিয় · {qps} QPS
+activeShift,Active shift,সক্রিয় শিফট
+agentChatFailed,The agent call failed: {message},এজেন্ট কল ব্যর্থ: {message}
+agentChatHint,Tool calls are shown for every answer,প্রতিটি উত্তরের জন্য টুল কল দেখানো হয়
+agentChatTitle,Agent console,এজেন্ট কনসোল
+agentConfirm,Confirm dispatch,ডিসপ্যাচ নিশ্চিত করুন
+agentConfirmedToast,Order {orderNo} created,অর্ডার {orderNo} তৈরি হয়েছে
+agentDecisionFailed,Decision failed: {message},সিদ্ধান্ত ব্যর্থ: {message}
+agentEmpty,"Ask about the yard, drivers, customs or a charge estimate.","ইয়ার্ড, ড্রাইভার, কাস্টমস বা খরচ সম্পর্কে জিজ্ঞাসা করুন।"
+agentFieldContainer,Container,কন্টেইনার
+agentFieldDestination,Destination,গন্তব্য
+agentFieldDistance,Distance,দূরত্ব
+agentFieldDriver,Driver,ড্রাইভার
+agentFieldEstimate,Estimated charge,আনুমানিক খরচ
+agentIntro,"Ask the dispatcher agent in your language. It reads live yard data through tools, proposes a dispatch, and waits for your confirmation before anything changes.","আপনার ভাষায় ডিসপ্যাচার এজেন্টকে জিজ্ঞাসা করুন। এটি টুলের মাধ্যমে লাইভ ইয়ার্ড ডেটা পড়ে, ডিসপ্যাচ প্রস্তাব দেয় এবং কিছু পরিবর্তনের আগে আপনার নিশ্চিতকরণের অপেক্ষা করে।"
+agentKpiConfirmed,Confirmed,নিশ্চিত
+agentKpiConfirmedHint,Approved by a human,মানুষের অনুমোদিত
+agentKpiProposals,Proposals,প্রস্তাব
+agentKpiProposalsHint,Stored agent proposals,সংরক্ষিত এজেন্ট প্রস্তাব
+agentKpiTools,Tools,টুল
+agentLoadFailed,Could not load the agent: {message},এজেন্ট লোড করা যায়নি: {message}
+agentMaxSteps,Max {steps} tool steps,সর্বোচ্চ {steps} টুল ধাপ
+agentModeLlm,LLM mode,এলএলএম মোড
+agentModeRuleBased,Rule-based mode,নিয়মভিত্তিক মোড
+agentOrderNo,Order {orderNo},অর্ডার {orderNo}
+agentPlaceholder,Ask the AI dispatcher…,এআই ডিসপ্যাচারকে জিজ্ঞাসা করুন…
+agentPromptCustoms,Customs check,কাস্টমস যাচাই
+agentPromptDispatch,Propose a dispatch,ডিসপ্যাচ প্রস্তাব
+agentPromptDrivers,Free drivers,মুক্ত ড্রাইভার
+agentPromptSummary,Yard summary,ইয়ার্ড সারসংক্ষেপ
+agentReject,Reject,প্রত্যাখ্যান
+agentRejectedToast,Proposal rejected,প্রস্তাব প্রত্যাখ্যাত
+agentReplyCharge,Estimated charge for {distanceKm} km: {amount} {currency}.,{distanceKm} কিমির আনুমানিক খরচ: {amount} {currency}।
+agentReplyConfirmed,Dispatch confirmed. Order {orderNo} is live.,ডিসপ্যাচ নিশ্চিত; অর্ডার {orderNo} সক্রিয়।
+agentReplyContainerNotEligible,Container {containerNo} is {status} and cannot be dispatched.,"কন্টেইনার {containerNo} এখন {status}, ডিসপ্যাচ করা যাবে না।"
+agentReplyContainers,{count} containers match; {inYard} are in the yard.,{count}টি কন্টেইনার মিলেছে; {inYard}টি ইয়ার্ডে আছে।
+agentReplyCustoms,Customs for {containerNo}: {status} ({reasonCode}).,{containerNo}-এর কাস্টমস: {status} ({reasonCode})।
+agentReplyCustomsBlocked,Container {containerNo} is blocked by customs: {status} ({reasonCode}).,কন্টেইনার {containerNo} কাস্টমস দ্বারা অবরুদ্ধ: {status} ({reasonCode})।
+agentReplyDrivers,{count} qualified drivers are free; best is {best}.,{count} জন যোগ্য ড্রাইভার মুক্ত; সেরা {best}।
+agentReplyNoContainer,No eligible container is in the yard right now.,এই মুহূর্তে ইয়ার্ডে উপযুক্ত কন্টেইনার নেই।
+agentReplyNoDriver,No qualified driver is free right now.,এই মুহূর্তে কোনো যোগ্য ড্রাইভার মুক্ত নেই।
+agentReplyProposal,"Proposal ready: {containerNo} with {driverCode}, about {amount} {currency}. Confirm to dispatch.","প্রস্তাব প্রস্তুত: {containerNo} ও {driverCode}, প্রায় {amount} {currency}। নিশ্চিত করলে ডিসপ্যাচ হবে।"
+agentReplyRejected,Proposal {proposalNo} was rejected; nothing changed.,প্রস্তাব {proposalNo} প্রত্যাখ্যাত; কিছু পরিবর্তন হয়নি।
+agentReplySummary,"{containers} containers, {inYard} in yard, {drivers} drivers available.","{containers}টি কন্টেইনার, {inYard}টি ইয়ার্ডে, {drivers} জন ড্রাইভার উপলব্ধ।"
+agentReplyToolFailed,Tool {tool} failed; try again.,টুল {tool} ব্যর্থ; আবার চেষ্টা করুন।
+agentSend,Send,পাঠান
+agentThinking,Agent is working…,এজেন্ট কাজ করছে…
+agentToolCheckCustoms,Customs check,কাস্টমস যাচাই
+agentToolEstimateCharge,Charge estimate,খরচের হিসাব
+agentToolGetYardSummary,Yard summary,ইয়ার্ড সারসংক্ষেপ
+agentToolListContainers,List containers,কন্টেইনার তালিকা
+agentToolListDrivers,Available drivers,উপলব্ধ ড্রাইভার
+agentToolProposeDispatch,Propose dispatch,ডিসপ্যাচ প্রস্তাব
+agentToolsHint,Whitelisted reads plus one proposal tool,শুধুমাত্র পড়ার অনুমোদিত টুল এবং একটি প্রস্তাব টুল
+agentToolsTitle,Tool catalog,টুল তালিকা
+agentToolUnknown,Tool,টুল
+aggregatedResponse,Aggregated response,একত্রিত প্রতিক্রিয়া
+aggregatedResponseReturns,Aggregated response returns,একত্রিত প্রতিক্রিয়া ফেরত দেয়
+aggregatingLiveContainerAndDriverState,Aggregating live container and driver state…,লাইভ কন্টেইনার ও চালকের অবস্থা একত্র করা হচ্ছে…
+aggregationUnavailable,Aggregation unavailable,একত্রীকরণ উপলব্ধ নেই
+aiAgentRole,AI dispatch assistant,এআই ডিসপ্যাচ সহকারী
+all,All,সব
+allDeclaredLive,All {count} declared services live,{count}টি ঘোষিত পরিষেবা সবই সক্রিয়
+allFrontEndCallsPassThrough,All front-end calls pass through,সব ফ্রন্ট-এন্ড কল এর মধ্য দিয়ে যায়
+allOrders,All orders,সব অর্ডার
+allStatuses,All statuses,সব অবস্থা
+andRunTheProbe,) and run the probe.,) এবং প্রোবটি চালান।
+andSubmitAnyDispatchOrderWhileArmedThe,and submit any dispatch order while armed: the API returns,এবং সক্রিয় থাকা অবস্থায় যেকোনো ডিসপ্যাচ অর্ডার জমা দিন: API ফেরত দেয়
+andValidatedAtTheGateway,and validated at the gateway.,এবং গেটওয়েতে যাচাই করা হয়।
+announcement,Announcement,ঘোষণা
+apiAuth,/api/auth/**,/api/auth/**
+apiGateway,API gateway,API গেটওয়ে
+apply,Apply,প্রয়োগ করুন
+architectureMap,Architecture map,আর্কিটেকচার ম্যাপ
+archLead,"{units} deployable units, one Nacos registry, an edge gateway and a verifiable closed-loop dispatch flow. Every box on this page maps to a running process.","{units}টি ডিপ্লয়যোগ্য ইউনিট, একটি Nacos রেজিস্ট্রি, একটি এজ গেটওয়ে এবং যাচাইযোগ্য ক্লোজড-লুপ ডিসপ্যাচ প্রবাহ। এই পৃষ্ঠার প্রতিটি বক্স একটি চলমান প্রসেসের সঙ্গে মিলে যায়।"
+armedOutageReturns503Proof,Armed outage returns 503,সক্রিয় বিভ্রাট 503 ফেরত দেয়
+armFailure,Arm failure,ব্যর্থতা সক্রিয় করুন
+atomicStateTransitions,Atomic state transitions,অ্যাটমিক অবস্থা পরিবর্তন
+auditAction,Action,কাজ
+auditActor,Actor,কার্যকারী
+auditAppendOnly,"Append-only, port 8088","শুধুমাত্র-সংযোজন, পোর্ট 8088"
+auditEmptyMessage,"Dispatch, billing, customs and agent actions appear here as soon as they happen.","ডিসপ্যাচ, বিলিং, কাস্টমস ও এজেন্টের কাজ ঘটামাত্রই এখানে দেখা যাবে।"
+auditEmptyTitle,No audit events yet,এখনও কোনো অডিট ইভেন্ট নেই
+auditEntity,Entity,সত্তা
+auditResult,Result,ফলাফল
+auditServiceRole,Append-only audit trail,শুধুমাত্র-সংযোজন অডিট ট্রেইল
+auditTime,Time,সময়
+auditTrail,Audit trail,অডিট ট্রেইল
+auditTrailHint,"Latest {count} append-only events from dispatch, billing, customs and the agent","ডিসপ্যাচ, বিলিং, কাস্টমস ও এজেন্ট থেকে সর্বশেষ {count}টি শুধুমাত্র-সংযোজন ইভেন্ট"
+auditUnavailable,Audit trail unavailable,অডিট ট্রেইল পাওয়া যাচ্ছে না
+authenticationRejected,Authentication rejected,প্রমাণীকরণ প্রত্যাখ্যাত
+autoRefresh,Auto-refresh,স্বয়ংক্রিয় রিফ্রেশ
+available,Available,উপলব্ধ
+avgRt,Avg RT,গড় RT
+avgRt2,Avg RT >,গড় RT >
+backToOperations,Back to operations,পরিচালনায় ফিরে যান
+baseDistancePriority,base + distance + priority,ভিত্তি + দূরত্ব + অগ্রাধিকার
+baseFee,Base fee,মূল ফি
+bay,Bay,বে
+bayClearance,Bay {bay} · clearance {clearance} m,বে {bay} · ক্লিয়ারেন্স {clearance} মিটার
+berth7NingboBeilunYard,Berth 7 · Ningbo Beilun Yard,বার্থ 7 · নিংবো বেইলুন ইয়ার্ড
+billingEmptyMessage,Create a dispatch order and its charge will appear here.,"একটি ডিসপ্যাচ অর্ডার তৈরি করুন, এর চার্জ এখানে দেখা যাবে।"
+billingEmptyTitle,No charges yet,এখনও কোনো চার্জ নেই
+billingFilter,Charge status,চার্জের অবস্থা
+billingFilterAll,All charges,সব চার্জ
+billingIntro,Every confirmed gate-out creates one charge. Cancelling an order voids its charge before the yard state is released.,প্রতিটি নিশ্চিত গেট-আউট একটি চার্জ তৈরি করে। অর্ডার বাতিল করলে ইয়ার্ডের অবস্থা মুক্ত হওয়ার আগেই তার চার্জ বাতিল হয়ে যায়।
+billingKpiPaid,Paid,পরিশোধিত
+billingKpiPending,Pending,মুলতুবি
+billingKpiTotal,Charges,চার্জ
+billingKpiTotalHint,One charge per dispatch order,প্রতি ডিসপ্যাচ অর্ডারে একটি চার্জ
+billingKpiValue,Ledger value,খতিয়ানের মূল্য
+billingKpiValueHint,{voided} voided charges,{voided}টি বাতিল চার্জ
+billingLedger,Charge ledger,চার্জ খতিয়ান
+billingLedgerHint,"Served by yard-billing-service on port {port}, one schema named yard_billing","yard-billing-service পোর্ট {port}-এ পরিবেশন করে, স্কিমার নাম yard_billing"
+billingLedgerRole,Billing ledger,বিলিং খতিয়ান
+billingLoadFailed,Could not load the billing ledger: {message},বিলিং খতিয়ান লোড করা যায়নি: {message}
+billingPay,Mark paid,পরিশোধিত হিসেবে চিহ্নিত করুন
+billingPayFailed,Could not mark the charge as paid: {message},চার্জটি পরিশোধিত হিসেবে চিহ্নিত করা যায়নি: {message}
+billingPaySuccess,Charge {chargeNo} marked as paid.,চার্জ {chargeNo} পরিশোধিত হিসেবে চিহ্নিত হয়েছে।
+billingRefresh,Refresh,রিফ্রেশ
+billingSearch,Search charges,চার্জ খুঁজুন
+billingSearchPlaceholder,"Charge, order, container or driver","চার্জ, অর্ডার, কন্টেইনার বা চালক"
+billingTableActions,Actions,অ্যাকশন
+billingTableCharge,Charge,চার্জ
+billingTableContainer,Container,কন্টেইনার
+billingTableCreated,Created,তৈরি হয়েছে
+billingTableDistance,Distance,দূরত্ব
+billingTableDriver,Driver,চালক
+billingTableOrder,Order,অর্ডার
+billingTableStatus,Status,অবস্থা
+billingTableTotal,Total,মোট
+blocked,Blocked,ব্লক করা হয়েছে
+blockedQps,blocked QPS,ব্লক করা QPS
+blockhandler,blockHandler →,blockHandler →
+blockQps,Block QPS,ব্লক QPS
+both8080And8082SubscribeToTheSame,; both 8080 and 8082 subscribe to the same dataId.,; 8080 এবং 8082 উভয়ই একই dataId-এ সাবস্ক্রাইব করে।
+browser,Browser,ব্রাউজার
+browserCallsGateway,Browser calls gateway,ব্রাউজার গেটওয়ে কল করে
+burstBlocked,{count} blocked · HTTP 429,{count}টি ব্লক · HTTP 429
+burstBlockedMessage,blockHandler returned HTTP 429 for the excess traffic in {elapsed} ms.,অতিরিক্ত ট্রাফিকের জন্য blockHandler {elapsed} ms-এ HTTP 429 ফেরত দিয়েছে।
+burstBlockedTitle,{blocked}/{burst} requests blocked by Sentinel,Sentinel {burst}টি অনুরোধের মধ্যে {blocked}টি ব্লক করেছে
+burstNotBlockedMessage,The rule may not be active yet. Refresh the Sentinel probe and try again.,নিয়মটি হয়তো এখনও সক্রিয় হয়নি। Sentinel প্রোব রিফ্রেশ করে আবার চেষ্টা করুন।
+burstProbeConsignee,Sentinel benchmark,Sentinel বেঞ্চমার্ক
+burstProbeDestination,Rate limit probe,রেট লিমিট প্রোব
+burstProbeFailed,Burst probe failed,বার্স্ট প্রোব ব্যর্থ হয়েছে
+burstProbeReturns429Proof,Burst probe returns 429,বার্স্ট প্রোব 429 ফেরত দেয়
+burstReached,{count} reached business logic,{count}টি অনুরোধ বিজনেস লজিক পর্যন্ত পৌঁছেছে
+burstRequestsIntentionallyUseUnknownContainer,Burst requests intentionally use unknown container,বার্স্ট অনুরোধে ইচ্ছাকৃতভাবে অজানা কন্টেইনার ব্যবহৃত হয়
+byLabel,by {user},{user} কর্তৃক
+cacheDemoFailed,Cache demo failed,ক্যাশ ডেমো ব্যর্থ হয়েছে
+cacheHitVsDatabaseRoundTrip,Cache hit versus database round trip,ক্যাশ হিট বনাম ডেটাবেস রাউন্ড ট্রিপ
+cacheHitVsH2RoundTrip,Cache hit vs H2 round trip,ক্যাশ হিট বনাম H2 রাউন্ড ট্রিপ
+cacheMessage,"{reads} reads: cold {cold} ms, warm {warm} ms, hit rate {rate}.","{reads}টি রিড: ঠান্ডা {cold} ms, উষ্ণ {warm} ms, হিট রেট {rate}।"
+cacheNoReads,No reads,কোনো রিড নেই
+cacheReads,Reads,রিড
+cacheStatsInstance,Cumulative per-instance stats · instance {port},ক্রমপুঞ্জিত প্রতি-ইনস্ট্যান্স পরিসংখ্যান · ইনস্ট্যান্স {port}
+caching,Caching,ক্যাশিং
+caffeine,Caffeine,Caffeine
+caffeineCacheProbe,Caffeine cache probe,Caffeine ক্যাশ প্রোব
+caffeineSpringCacheCacheStatsExposedBy,Caffeine + Spring Cache · cache stats exposed by,Caffeine + Spring Cache · ক্যাশ পরিসংখ্যান প্রকাশ করে
+caffeineStatsArePerInstance,Caffeine statistics are per instance; run the probe on this instance to populate them.,Caffeine পরিসংখ্যান প্রতি ইনস্ট্যান্সে আলাদা; এগুলো পূরণ করতে এই ইনস্ট্যান্সে প্রোব চালান।
+callee,Callee,কলগ্রাহী
+caller,Caller,কলকারী
+calls,calls,কল
+cancel,Cancel,বাতিল করুন
+cancelAndRelease,Cancel and release,বাতিল করুন ও মুক্ত করুন
+cancelDispatchOrder,Cancel dispatch order,ডিসপ্যাচ অর্ডার বাতিল করুন
+cancellationReason,Cancellation reason,বাতিলের কারণ
+cancelled,Cancelled,বাতিল হয়েছে
+cancelledByOperator,Cancelled by operator,অপারেটর কর্তৃক বাতিল
+cancellingWillReleaseTheDriversActiveLoadAnd,Cancelling will release the driver's active load and return the container from,বাতিল করলে চালকের সক্রিয় লোড মুক্ত হবে এবং কন্টেইনারটি ফিরে আসবে
+cancelOrder,Cancel order,অর্ডার বাতিল করুন
+capacity,Capacity,ধারণক্ষমতা
+cbClosedFlowing,Closed · traffic flows,ক্লোজড · ট্রাফিক চলছে
+cbGuide,"Send six slow probes to open the breaker. Wait nine seconds, send one probe to pass through half-open. A fast probe closes it; a slow probe opens it again.",ব্রেকার ওপেন করতে ছয়টি ধীর প্রোব পাঠান। নয় সেকেন্ড অপেক্ষা করে একটি প্রোব পাঠান যাতে হাফ-ওপেন পেরোয়। দ্রুত প্রোব এটি বন্ধ করে; ধীর প্রোব আবার ওপেন করে।
+cbHalfOpenProbing,Half-open · probing,হাফ-ওপেন · প্রোব চলছে
+cbOpenFailing,Open · failing fast,ওপেন · দ্রুত ব্যর্থ হচ্ছে
+chaosArmed,Chaos mode armed,কেওস মোড সক্রিয়
+chaosArmedMessage,The next dispatch request will hit the Sentinel fallback with HTTP 503.,পরবর্তী ডিসপ্যাচ অনুরোধ HTTP 503 নিয়ে Sentinel ফলব্যাকে যাবে।
+chaosCleared,Chaos mode cleared,কেওস মোড মুক্ত
+chaosClearedMessage,Dispatch orchestration is healthy again.,ডিসপ্যাচ অর্কেস্ট্রেশন আবার সুস্থ অবস্থায় আছে।
+chaosDefaultReason,Simulated downstream outage for the Sentinel fallback demo,Sentinel ফলব্যাক ডেমোর জন্য সিমুলেট করা ডাউনস্ট্রিম বিভ্রাট
+chaosToggleFailed,Chaos toggle failed,কেওস টগল ব্যর্থ হয়েছে
+chaosToggleInsideOrchestration,Chaos toggle inside orchestration,অর্কেস্ট্রেশনের ভেতরের কেওস টগল
+circuitBreakerProbeFailed,Circuit breaker probe failed,সার্কিট ব্রেকার প্রোব ব্যর্থ হয়েছে
+circuitbreakerprobeRtDegradationRule,circuitBreakerProbe · RT degradation rule,circuitBreakerProbe · RT অবনতি নিয়ম
+circuitBreakerReset,Circuit breaker reset,সার্কিট ব্রেকার রিসেট
+circuitBreakerResetMessage,Rule reinstalled and state is CLOSED again.,নিয়ম পুনরায় ইনস্টল হয়েছে এবং অবস্থা আবার CLOSED।
+circuitBreakerStates,Circuit breaker states,সার্কিট ব্রেকারের অবস্থা
+clearance,Clearance,ক্লিয়ারেন্স
+clearFailure,Clear failure,ব্যর্থতা মুক্ত করুন
+clickRowToDispatch,Click a row to dispatch,ডিসপ্যাচ করতে একটি সারিতে ক্লিক করুন
+clientSide,client-side,ক্লায়েন্ট-সাইড
+close,Close,বন্ধ করুন
+closed,Closed,ক্লোজড
+closeDialog,Close dialog,ডায়ালগ বন্ধ করুন
+closedLoopDispatch,Closed-loop dispatch,ক্লোজড-লুপ ডিসপ্যাচ
+closedLoopGateOutRecordsWithContainerAnd,Closed-loop gate-out records with container and driver service ports,কন্টেইনার ও চালক সার্ভিসের পোর্টসহ ক্লোজড-লুপ গেট-আউট রেকর্ড
+closedLoopOrchestrator,Closed-loop orchestrator,ক্লোজড-লুপ অর্কেস্ট্রেটর
+closingStep,Close step,ক্লোজ ধাপ
+closingStepMessage,Probe mode switched to normal so the half-open probe closes the breaker.,হাফ-ওপেন প্রোব ব্রেকার বন্ধ করতে প্রোব মোড স্বাভাবিকে বদলানো হয়েছে।
+coldRead,Cold read,ঠান্ডা রিড
+coldVsWarmReadTimingsProof,Cold vs warm read timings,ঠান্ডা বনাম উষ্ণ রিডের সময়কাল
+commandEveryBox,Command every box.,প্রতিটি বক্স কমান্ড করুন।
+communicationFlows,Communication flows,যোগাযোগ প্রবাহ
+communicationHint,"Who calls whom, and over which transport. Dashboards and governance routes share the dispatch service.","কে কাকে, কোন ট্রান্সপোর্টে কল করে। ড্যাশবোর্ড ও গভর্নেন্স রুট একই ডিসপ্যাচ সার্ভিস ব্যবহার করে।"
+compensatingTransaction,Compensating transaction,কম্পেনসেটিং ট্রানজেকশন
+compensationOverDistributedTransactions,Compensation over distributed transactions,বিতরণকৃত ট্রানজেকশনের বদলে কম্পেনসেশন
+complete,Complete,সম্পন্ন করুন
+completed,Completed,সম্পন্ন
+completeOrder,Complete order,অর্ডার সম্পন্ন করুন
+configAnnouncement,Yard density is stable. Use gate lanes 2 and 4 for outbound moves.,ইয়ার্ডের ঘনত্ব স্থিতিশীল। আউটবাউন্ড মুভের জন্য গেট লেন 2 ও 4 ব্যবহার করুন।
+configGateMessage,Gate 3 crane maintenance window moved to 23:00,গেট 3 ক্রেন রক্ষণাবেক্ষণের সময়সূচি 23:00-তে সরানো হয়েছে
+configRefresh,Config refresh,কনফিগ রিফ্রেশ
+configSnapshotRefreshed,Config snapshot refreshed,কনফিগ স্ন্যাপশট রিফ্রেশ হয়েছে
+confirmed,Confirmed,নিশ্চিত
+confirmGateOut,Confirm gate-out,গেট-আউট নিশ্চিত করুন
+consignee,Consignee,প্রাপক
+console,Console,কনসোল
+container,Container,কন্টেইনার
+containerDispatchedDriverOnTripOrderPersistedDetail,"Container → DISPATCHED, driver → ON_TRIP, order persisted in MySQL. Failures trigger compensation.","কন্টেইনার → DISPATCHED, চালক → ON_TRIP, অর্ডার MySQL-এ সংরক্ষিত। ব্যর্থতা ক্ষতিপূরণ সক্রিয় করে।"
+containerDriverOrderStateInOneRequest,Container + driver + order state in one request,"এক অনুরোধে কন্টেইনার, চালক ও অর্ডারের অবস্থা"
+containerInstances,Container instances,কন্টেইনার ইনস্ট্যান্স
+containerNumber,Container number,কন্টেইনার নম্বর
+containerResultMeta,{size} · {type} · bay {bay},{size} · {type} · বে {bay}
+containerRules,Container rules,কন্টেইনার নিয়ম
+containerRulesEnforced,Container rules enforced,কন্টেইনার নিয়ম প্রয়োগ করা হয়েছে
+containerserviceportAlternates80808082Proof,containerServicePort alternates 8080 / 8082,containerServicePort 8080 / 8082 পালাক্রমে ব্যবহার করে
+containersShown,{shown} of {total} containers · MySQL 8,{total}টি কন্টেইনারের মধ্যে {shown}টি · MySQL 8
+containerYardControlTower,Container Yard Control Tower,কন্টেইনার ইয়ার্ড কন্ট্রোল টাওয়ার
+controlTower,Control Tower,কন্ট্রোল টাওয়ার
+corsPreflightAndJwtValidationAreEnforcedBy,. CORS preflight and JWT validation are enforced by the gateway.,। CORS প্রিফ্লাইট ও JWT যাচাই গেটওয়ে প্রয়োগ করে।
+couldNotApplyRule,Could not apply rule,নিয়ম প্রয়োগ করা যায়নি
+couldNotDisableRule,Could not disable rule,নিয়ম নিষ্ক্রিয় করা যায়নি
+couldNotReadTheLiveTopology,Could not read the live topology,লাইভ টপোলজি পড়া যায়নি
+couldNotSetProbeMode,Could not set probe mode,প্রোব মোড সেট করা যায়নি
+countdown,Wait,অপেক্ষা
+courseRubricCapabilitiesWhereTheyLiveAndHow,"Course rubric capabilities, where they live, and how to prove them in the demo","কোর্স রুব্রিকের সক্ষমতাগুলো, সেগুলো কোথায় থাকে এবং ডেমোতে কীভাবে প্রমাণ করা যায়"
+createAnOrderFromAnInYardContainer,Create an order from an in-yard container to exercise the cross-service flow.,ক্রস-সার্ভিস প্রবাহ পরীক্ষা করতে ইয়ার্ডে থাকা কন্টেইনার থেকে একটি অর্ডার তৈরি করুন।
+createAnother,Create another,আরেকটি তৈরি করুন
+createdAtLabel,created {date},{date}-এ তৈরি
+createDispatchOrder,Create dispatch order,ডিসপ্যাচ অর্ডার তৈরি করুন
+createdispatchorderQpsGate,createDispatchOrder · QPS gate,createDispatchOrder · QPS গেট
+createTheFirstOrder,Create the first order,প্রথম অর্ডার তৈরি করুন
+crossServiceClosedLoop,Cross-service closed loop,ক্রস-সার্ভিস ক্লোজড লুপ
+customerPostponedPickup,Customer postponed pickup,গ্রাহক পিকআপ স্থগিত করেছেন
+customs,Customs,কাস্টমস
+customsGateRole,Customs gate,কাস্টমস গেট
+customsNotFiled,No customs filing,কাস্টমস ঘোষণা নেই
+dashboardAggregationFailed,Dashboard aggregation failed,ড্যাশবোর্ড একত্রীকরণ ব্যর্থ হয়েছে
+databaseOwnership,Database ownership,ডেটাবেস মালিকানা
+databaseOwnershipHint,Every service owns one schema. Counts and sizes are read from the live MySQL catalog.,প্রতিটি সার্ভিস একটি স্কিমার মালিক। সংখ্যা ও আকার লাইভ MySQL ক্যাটালগ থেকে পড়া হয়।
+databaseOwnershipSource,Source: information_schema.SCHEMATA and TABLES on 127.0.0.1:3306.,উৎস: 127.0.0.1:3306-এ information_schema.SCHEMATA ও TABLES।
+declarativeRpc,Declarative RPC,ডিক্লারেটিভ RPC
+declaredVsLive,"{declared} declared, {stopped} stopped","{declared}টি ঘোষিত, {stopped}টি বন্ধ"
+degradation,Degradation,অবনতি
+degradationFallback,Degradation fallback,অবনতি ফলব্যাক
+demoAdministrator,Administrator,প্রশাসক
+demoCredentialsBelow,demo credentials below,নিচে ডেমো ক্রেডেনশিয়াল
+demoDutyOperator,Duty Operator,ডিউটি অপারেটর
+demoOperators,Demo operators,ডেমো অপারেটর
+demoStateReset,Demo state reset,ডেমো অবস্থা রিসেট
+demoStateResetMessage,Deleted {count} orders; containers and drivers restored.,{count}টি অর্ডার মুছে ফেলা হয়েছে; কন্টেইনার ও চালক পুনরুদ্ধার করা হয়েছে।
+demoYardSupervisor,Yard Supervisor,ইয়ার্ড সুপারভাইজার
+dependsOn,Depends on,নির্ভরশীলতা
+deployableInventory,Deployable inventory,ডিপ্লয়যোগ্য ইনভেন্টরি
+destination,Destination,গন্তব্য
+discoveryClientReturnedNoServicesConfirmNacosIs,Discovery client returned no services. Confirm Nacos is running on 8848.,ডিসকভারি ক্লায়েন্ট কোনো সার্ভিস ফেরত দেয়নি। Nacos 8848-এ চলছে কিনা নিশ্চিত করুন।
+dismissNotification,Dismiss notification,বিজ্ঞপ্তি বাতিল করুন
+dispatch,Dispatch,ডিসপ্যাচ
+dispatchableCount,{count} dispatchable,{count}টি ডিসপ্যাচযোগ্য
+dispatchChecksQualificationExpiryAndLoadCapacityDetail,"Dispatch checks qualification, expiry and load capacity, then atomically assigns the driver.","ডিসপ্যাচ যোগ্যতা, মেয়াদ ও লোড ধারণক্ষমতা যাচাই করে, তারপর অ্যাটমিকভাবে চালক বরাদ্দ করে।"
+dispatched,Dispatched,ডিসপ্যাচ করা হয়েছে
+dispatchedBoxes,Dispatched boxes,ডিসপ্যাচ করা বক্স
+dispatchFailed,Dispatch failed,ডিসপ্যাচ ব্যর্থ হয়েছে
+dispatchOrderDetail,Dispatch order detail,ডিসপ্যাচ অর্ডারের বিবরণ
+dispatchOrders,Dispatch orders,ডিসপ্যাচ অর্ডার
+dispatchPort,dispatch port,ডিসপ্যাচ পোর্ট
+dispatchRejected,Dispatch rejected,ডিসপ্যাচ প্রত্যাখ্যাত
+dispatchRequestLifecycle,Dispatch request lifecycle,ডিসপ্যাচ অনুরোধের জীবনচক্র
+dispatchRevenue,Dispatch revenue,ডিসপ্যাচ রাজস্ব
+dispatchUnrestricted,Dispatch traffic is unrestricted again.,ডিসপ্যাচ ট্রাফিক আবার সীমাহীন।
+distance,Distance,দূরত্ব
+distanceFee,Distance fee,দূরত্ব ফি
+distanceKm,Distance ({distance} km),দূরত্ব ({distance} কিমি)
+distanceValue,{distance} km,{distance} কিমি
+domain,Domain,ডোমেইন
+domainX2,Domain · x2,ডোমেইন · x2
+down,down,ডাউন
+downstreamHealthy,Downstream healthy,ডাউনস্ট্রিম সুস্থ
+downstreamHealthyHint,No forced failure is active,কোনো জোরপূর্বক ব্যর্থতা সক্রিয় নেই
+driver,Driver,চালক
+driverCapacity,Driver capacity,চালকের ধারণক্ষমতা
+driverEligibility,Driver eligibility,চালকের যোগ্যতা
+driverOption,{name} · {code} · {plate} · {loads}/{max} loads,{name} · {code} · {plate} · {loads}/{max} লোড
+driverReadiness,Driver readiness,চালকের প্রস্তুতি
+driverRoster,Driver roster,চালক তালিকা
+driversReadyOnTrip,{ready} ready · {onTrip} on trip,{ready} প্রস্তুত · {onTrip} যাত্রায়
+driverTruck,Driver / truck,চালক / ট্রাক
+edge,Edge,এজ
+edgeGateway,Edge gateway,এজ গেটওয়ে
+edgeOrchestrationDomainServicesInfrastructure,Edge → orchestration → domain services → infrastructure,এজ → অর্কেস্ট্রেশন → ডোমেইন সার্ভিস → ইনফ্রাস্ট্রাকচার
+eGJiangsuLogisticsCo,e.g. Jiangsu Logistics Co.,যেমন জিয়াংসু লজিস্টিকস কো.
+eGSuzhouIndustrialPark,e.g. Suzhou Industrial Park,যেমন সুঝো ইন্ডাস্ট্রিয়াল পার্ক
+emptyMessage,Adjust the filters or refresh the dataset.,ফিল্টার সমন্বয় করুন বা ডেটাসেট রিফ্রেশ করুন।
+emptyTitle,Nothing here yet,এখনও কিছু নেই
+enterControlTower,Enter control tower,কন্ট্রোল টাওয়ারে প্রবেশ করুন
+entries,entries,এন্ট্রি
+errorAuthorizationRequired,A bearer token is required.,একটি বিয়ারার টোকেন প্রয়োজন।
+errorBillingCheckFailed,Billing check failed: {reason},বিলিং যাচাই ব্যর্থ হয়েছে: {reason}
+errorChaosFallback,Dispatch orchestration is temporarily degraded. Try again when the chaos probe is off.,ডিসপ্যাচ অর্কেস্ট্রেশন সাময়িকভাবে ডিগ্রেড হয়েছে। কেওস প্রোব বন্ধ করে আবার চেষ্টা করুন।
+errorChargeChanged,Charge {chargeNo} changed concurrently. Refresh and retry.,চার্জ {chargeNo} একসাথে পরিবর্তিত হয়েছে। রিফ্রেশ করে আবার চেষ্টা করুন।
+errorChargeNotFound,Charge {chargeNo} was not found.,চার্জ {chargeNo} পাওয়া যায়নি।
+errorChargePaidCannotVoid,Charge {chargeNo} is already paid; a refund is required before voiding.,চার্জ {chargeNo} ইতিমধ্যে পরিশোধিত; বাতিল করার আগে অর্থ ফেরত প্রয়োজন।
+errorChargeVoidCannotPay,Charge {chargeNo} is void and cannot be paid.,চার্জ {chargeNo} বাতিল হয়েছে এবং পরিশোধ করা যাবে না।
+errorContainerChanged,Container {containerNo} changed concurrently. Refresh and retry.,কন্টেইনার {containerNo} একসাথে পরিবর্তিত হয়েছে। রিফ্রেশ করে আবার চেষ্টা করুন।
+errorContainerClearance,Yard clearance {actual} m is below the required {required} m.,ইয়ার্ড ক্লিয়ারেন্স {actual} m প্রয়োজনীয় {required} m-এর কম।
+errorContainerExists,Container {containerNo} already exists.,কন্টেইনার {containerNo} ইতিমধ্যে বিদ্যমান।
+errorContainerExpectedStatus,"Container {containerNo} is {status}, expected {expected}. Refresh and retry.","কন্টেইনার {containerNo} বর্তমানে {status}, প্রত্যাশিত {expected}। রিফ্রেশ করে আবার চেষ্টা করুন।"
+errorContainerIllegalTransition,Illegal container transition {from} → {to}.,অবৈধ কন্টেইনার রূপান্তর {from} → {to}।
+errorContainerNotDispatchable,Container {containerNo} is {status} and cannot be dispatched.,কন্টেইনার {containerNo} বর্তমানে {status} এবং ডিসপ্যাচ করা যাবে না।
+errorContainerNotFound,Container {containerNo} was not found.,কন্টেইনার {containerNo} পাওয়া যায়নি।
+errorContainerNumberLength,Container number must be 6-20 characters.,কন্টেইনার নম্বর 6-20 অক্ষরের হতে হবে।
+errorContainerOverweight,Cargo weight exceeds the container maximum gross weight.,পণ্যের ওজন কন্টেইনারের সর্বোচ্চ মোট ওজনের বেশি।
+errorContainerOverweightCheck,Cargo weight {weight} kg exceeds the maximum gross weight {max} kg.,পণ্যের ওজন {weight} kg সর্বোচ্চ মোট ওজন {max} kg ছাড়িয়েছে।
+errorContainerUnsupportedStatus,Unsupported container status: {status}.,অসমর্থিত কন্টেইনার অবস্থা: {status}।
+errorCustomsHold,Container {containerNo} is on customs HOLD and cannot be dispatched.,কন্টেইনার {containerNo} কাস্টমস হোল্ডে আছে এবং ডিসপ্যাচ করা যাবে না।
+errorCustomsInspection,Container {containerNo} is held for customs INSPECTION.,কন্টেইনার {containerNo} কাস্টমস পরিদর্শনের জন্য রাখা হয়েছে।
+errorDispatchChaos,Simulated mid-flow failure after driver claim: {reason},চালক দাবির পরে অনুকরণ করা মধ্যপথ ব্যর্থতা: {reason}
+errorDispatchClaimFailed,Unable to claim driver capacity: {reason},চালকের ক্ষমতা দাবি করা যায়নি: {reason}
+errorDriverActiveLoads,Driver {driverCode} still has {count} active loads and cannot change status.,চালক {driverCode}-এর এখনও {count}টি সক্রিয় লোড রয়েছে এবং অবস্থা পরিবর্তন করা যাবে না।
+errorDriverAtLimit,Driver {driverCode} is at the active-load limit and cannot become available.,চালক {driverCode} সক্রিয় লোডের সীমায় রয়েছে এবং উপলব্ধ হতে পারবে না।
+errorDriverChanged,Driver {driverCode} changed concurrently. Refresh and retry.,চালক {driverCode} একসাথে পরিবর্তিত হয়েছে। রিফ্রেশ করে আবার চেষ্টা করুন।
+errorDriverLoadLimit,Driver {driverCode} has reached the active-load limit ({loads}).,চালক {driverCode} সক্রিয় লোডের সীমায় পৌঁছেছে ({loads})।
+errorDriverNotAvailable,Driver {driverCode} is {status}; only available drivers can be assigned.,চালক {driverCode} বর্তমানে {status}; কেবল উপলব্ধ চালকদের নিয়োগ করা যায়।
+errorDriverNotFound,Driver {driverCode} was not found.,চালক {driverCode} পাওয়া যায়নি।
+errorDriverOnTripAutomatic,ON_TRIP is set automatically when a dispatch order claims the driver.,ডিসপ্যাচ অর্ডার চালককে দাবি করলে ON_TRIP স্বয়ংক্রিয়ভাবে সেট হয়।
+errorDriverQualificationExpired,Driver {driverCode} has an expired qualification ({date}).,চালক {driverCode}-এর যোগ্যতার মেয়াদ শেষ হয়েছে ({date})।
+errorDriverUnsupportedStatus,Unsupported driver status: {status}.,অসমর্থিত চালক অবস্থা: {status}।
+errorGatewayUnreachable,Cannot reach the API gateway at {baseUrl}. Check that the stack is running. ({message}),{baseUrl}-এ API গেটওয়ে পৌঁছানো যাচ্ছে না। স্ট্যাক চলছে কিনা যাচাই করুন। ({message})
+errorInvalidCredentials,Invalid username or password,ব্যবহারকারীর নাম বা পাসওয়ার্ড ভুল
+errorOperatorInactive,Operator account is {status}.,অপারেটর অ্যাকাউন্টের অবস্থা {status}।
+errorOperatorMissing,This operator no longer exists.,এই অপারেটর আর নেই।
+errorOrderNotCancellable,Only confirmed orders can be cancelled.,কেবল নিশ্চিত করা অর্ডার বাতিল করা যায়।
+errorOrderNotCompletable,Only confirmed orders can be completed.,কেবল নিশ্চিত করা অর্ডার সম্পন্ন করা যায়।
+errorOrderNotFound,Dispatch order {orderNo} was not found.,ডিসপ্যাচ অর্ডার {orderNo} পাওয়া যায়নি।
+errorTokenInvalid,Your session has expired. Sign in again.,আপনার সেশন মেয়াদোত্তীর্ণ হয়েছে। আবার সাইন ইন করুন।
+errorUnknown,Something went wrong. Try again.,কিছু একটা ভুল হয়েছে। আবার চেষ্টা করুন।
+everyFrontEndCallEntersThrough8081And,Every front-end call enters through 8081 and is resolved with,প্রতিটি ফ্রন্ট-এন্ড কল 8081 দিয়ে প্রবেশ করে এবং এর মাধ্যমে সমাধান হয়
+evictions,evictions,এভিকশন
+exceptions,Exceptions,ব্যতিক্রম
+exceptionstoignoreBizexceptionBusinessRejectionsKeep400404409,exceptionsToIgnore = BizException · business rejections keep 400/404/409 semantics.,exceptionsToIgnore = BizException · বিজনেস প্রত্যাখ্যান 400/404/409 সেমান্টিক্স ধরে রাখে।
+expiredDaysAgo,Expired {days}d ago,{days} দিন আগে মেয়াদ শেষ হয়েছে
+expiresInDays,Expires in {days}d,{days} দিনে মেয়াদ শেষ হবে
+failFast,Fail fast,দ্রুত ব্যর্থ হোন
+failuresFallBackWithoutChangingState,; failures fall back without changing state.,; ব্যর্থতাগুলো অবস্থা না বদলেই ফলব্যাকে যায়।
+fallback,· fallback →,· ফলব্যাক →
+fee,Fee,ফি
+fire12RequestBurst,Fire 12-request burst,12-অনুরোধের বার্স্ট চালান
+flowControl,Flow control,ফ্লো কন্ট্রোল
+flowFallback,flow + fallback,ফ্লো + ফলব্যাক
+flowRuleDisabled,Flow rule disabled,ফ্লো নিয়ম নিষ্ক্রিয়
+gateFee,Gate fee,গেট ফি
+gateOutCompleted,gate-out completed,গেট-আউট সম্পন্ন
+gateOutConfirmed,Gate-out confirmed,গেট-আউট নিশ্চিত
+gateway,Gateway,গেটওয়ে
+gateway8081,Gateway 8081,গেটওয়ে 8081
+gatewayJwtCheck,Gateway JWT check,গেটওয়ে JWT যাচাই
+gatewayRoutes,gateway routes,গেটওয়ে রুট
+gatewayRoutingTable,Gateway routing table,গেটওয়ে রাউটিং টেবিল
+goodAfternoon,Good afternoon,শুভ অপরাহ্ন
+goodEvening,Good evening,শুভ সন্ধ্যা
+goodMorning,Good morning,শুভ সকাল
+governanceCapabilities,Governance capabilities,গভর্নেন্স সক্ষমতা
+governanceCapabilityMatrix,Governance capability matrix,গভর্নেন্স সক্ষমতা ম্যাট্রিক্স
+governanceIsAFirstClassApi,Governance is a first-class API,গভর্নেন্স একটি প্রথম শ্রেণির API
+governanceYouCanActuallySee,Governance you can actually see,যে গভর্নেন্স আপনি সত্যিই দেখতে পারেন
+govPartialUnavailable,Some governance endpoints are unavailable,কিছু গভর্নেন্স এন্ডপয়েন্ট উপলব্ধ নেই
+greetingOperator,"{greeting}, operator.","{greeting}, অপারেটর।"
+guarded,Guarded,সুরক্ষিত
+h2Mysql,MySQL 8,MySQL 8
+halfOpen,Half-open,হাফ-ওপেন
+hidePassword,Hide password,পাসওয়ার্ড লুকান
+high120,High (+¥120),উচ্চ (+¥120)
+hitRate,hit rate,হিট রেট
+hitRateAcross,Hit rate across {count} reads,{count}টি রিডে হিট রেট
+hitsMisses,hits {hits} · misses {misses},হিট {hits} · মিস {misses}
+httpsCors,HTTPS / CORS,HTTPS / CORS
+i18nServiceRole,Message templates & translation,বার্তা টেমপ্লেট ও অনুবাদ
+identity,Identity,পরিচয়
+identityProvider,Identity provider,পরিচয় প্রদানকারী
+infraCaffeine,Caffeine,Caffeine
+infraLoadBalancer,LoadBalancer,LoadBalancer
+infraNacos,Nacos,Nacos
+infraSentinel,Sentinel,Sentinel
+inProcess,in-process,ইন-প্রসেস
+instancePortLabel,· instance {port},· ইনস্ট্যান্স {port}
+instancesCount,{count} instances,{count}টি ইনস্ট্যান্স
+instancesUp,{count} up,{count}টি চালু
+instanceWordMany,instances,ইনস্ট্যান্স
+instanceWordOne,instance,ইনস্ট্যান্স
+inventoryGateOutStateMachine,Inventory · gate-out state machine,ইনভেন্টরি · গেট-আউট স্টেট মেশিন
+inYard,In yard,ইয়ার্ডে
+isolatedFrom,Isolated from,থেকে বিচ্ছিন্ন
+jwtFilter,JWT filter,JWT ফিল্টার
+jwtInMemoryLocalstorage,JWT in memory + localStorage,মেমরি + localStorage-এ JWT
+jwtValidatedAtTheEdge,JWT validated at the edge,এজে JWT যাচাই করা হয়
+keepOrder,Keep order,অর্ডার রাখুন
+km,km,কিমি
+kpiActiveDispatch,Active dispatch,সক্রিয় ডিসপ্যাচ
+kpiDispatchHint,{today} created today · {completed} completed,আজ {today}টি তৈরি · {completed}টি সম্পন্ন
+kpiDriversAvailable,Drivers available,উপলব্ধ চালক
+kpiDriversHint,{onTrip} on trip · {expired} expired docs,{onTrip} যাত্রায় · {expired}টি মেয়াদোত্তীর্ণ নথি
+kpiInventoryHint,{inYard} in yard · {capacity} capacity,{inYard} ইয়ার্ডে · {capacity} ধারণক্ষমতা
+kpiUtilizationHint,{dispatched} dispatched · {maintenance} in maintenance,{dispatched} ডিসপ্যাচকৃত · {maintenance} রক্ষণাবেক্ষণে
+kpiYardInventory,Yard inventory,ইয়ার্ড ইনভেন্টরি
+kpiYardUtilization,Yard utilization,ইয়ার্ড ব্যবহার
+language,Language,ভাষা
+lastSync,Last sync,সর্বশেষ সিঙ্ক
+lbRoutesCount,{count} lb:// routes,{count}টি lb:// রুট
+lbServiceDiscovery,lb:// service discovery,lb:// সার্ভিস ডিসকভারি
+library,Library,লাইব্রেরি
+liveControlPlane,Live control plane,লাইভ কন্ট্রোল প্লেন
+liveDiscoveryViewFromNacosThrough,Live discovery view from Nacos through,Nacos থেকে লাইভ ডিসকভারি ভিউ
+liveInstanceListAboveProof,Live instance list above,উপরের লাইভ ইনস্ট্যান্স তালিকা
+liveNacosInstanceCountsMergedWithDeclaredPorts,Live Nacos instance counts merged with declared ports,ঘোষিত পোর্টের সাথে লাইভ Nacos ইনস্ট্যান্স সংখ্যা একত্রিত
+liveSnapshot,Live snapshot · instance {port},লাইভ স্ন্যাপশট · ইনস্ট্যান্স {port}
+liveYardFeed,LIVE YARD FEED,লাইভ ইয়ার্ড ফিড
+liveYardOperations,Live yard operations,লাইভ ইয়ার্ড পরিচালনা
+liveYardState,Live yard state,লাইভ ইয়ার্ড অবস্থা
+llmCardSubtitle,Test the dispatcher OpenAI-compatible provider; only the mode and model are shown,ডিসপ্যাচারের OpenAI-সামঞ্জস্যপূর্ণ সরবরাহকারী পরীক্ষা করুন; শুধু মোড ও মডেল দেখানো হয়
+llmCardTitle,LLM provider,LLM সরবরাহকারী
+llmKeySet,API key configured,API কী কনফিগার করা আছে
+llmModeLlm,LLM mode,LLM মোড
+llmModeRule,Rule-based mode,নিয়মভিত্তিক মোড
+llmNeverKey,The API key is never exposed,API কী কখনো প্রকাশ করা হয় না
+llmNoKey,No API key - rule-based,API কী নেই - নিয়মভিত্তিক
+llmProviderHint,The key is read from YARD_LLM_API_KEY at runtime and is never returned by the API.,কীটি রানটাইমে YARD_LLM_API_KEY থেকে পড়া হয় এবং API কখনো তা ফেরত দেয় না।
+llmTag,AI,AI
+llmTestButton,Test provider,সরবরাহকারী পরীক্ষা করুন
+loadbalancer,LoadBalancer,LoadBalancer
+loadBalancing,Load balancing,লোড ব্যালেন্সিং
+loading,Loading…,লোড হচ্ছে…
+loginBcryptHs256,Login · BCrypt · HS256,লগইন · BCrypt · HS256
+maintenance,Maintenance,রক্ষণাবেক্ষণ
+markAllRead,Mark all read,সব পঠিত হিসেবে চিহ্নিত করুন
+maxWeight,max {weight},সর্বোচ্চ {weight}
+message,Message,বার্তা
+metres,metres,মিটার
+microservices,Microservices,মাইক্রোসার্ভিস
+min,Min,সর্বনিম্ন
+minClearance,Min clearance,সর্বনিম্ন ক্লিয়ারেন্স
+mobileNavigation,Mobile navigation,মোবাইল নেভিগেশন
+monitorContainerInventoryDriverReadinessAndTheGate,"Monitor container inventory, driver readiness and the gate-out pipeline. Every dispatch is a closed-loop request through the gateway.","কন্টেইনার ইনভেন্টরি, চালকের প্রস্তুতি ও গেট-আউট পাইপলাইন পর্যবেক্ষণ করুন। প্রতিটি ডিসপ্যাচ গেটওয়ে দিয়ে যাওয়া একটি ক্লোজড-লুপ অনুরোধ।"
+moveEveryTruck,Move every truck.,প্রতিটি ট্রাক চালান।
+mysql8,MySQL 8,MySQL 8
+mysql8RunsOneSchemaPerServiceBody,"MySQL 8 runs one schema per service. Both container instances share yard_container, so round-robin load balancing stays observable instead of cosmetic.","MySQL 8-এ প্রতি সার্ভিসে একটি স্কিমা থাকে। দুটি কন্টেইনার ইনস্ট্যান্সই yard_container শেয়ার করে, তাই রাউন্ড-রবিন লোড ব্যালেন্সিং নিছক সাজসজ্জা নয়, পর্যবেক্ষণযোগ্য থাকে।"
+mysql8Yard,MySQL 8 · yard_*,MySQL 8 · yard_*
+mysqlAbortedConnects,Aborted connects,বাতিল সংযোগ
+mysqlCheckedAt,Checked at,যাচাইয়ের সময়
+mysqlConnections,Connections,সংযোগ
+mysqlDataSize,Data size,ডেটার আকার
+mysqlMonitoring,MySQL monitoring,MySQL পর্যবেক্ষণ
+mysqlOwner,Owner,মালিক
+mysqlQuestions,Questions,প্রশ্ন
+mysqlRows,Rows (est.),সারি (আনুমানিক)
+mysqlRunningThreads,Running threads,চলমান থ্রেড
+mysqlSchemas,Schemas,স্কিমা
+mysqlSlowQueries,Slow queries,ধীর কুয়েরি
+mysqlSourceNote,"Source: VERSION(), SHOW GLOBAL STATUS and information_schema. Row counts are InnoDB estimates.","উৎস: VERSION(), SHOW GLOBAL STATUS এবং information_schema। সারি সংখ্যা InnoDB-এর আনুমানিক হিসাব।"
+mysqlSubtitle,Live server status and schema ownership,লাইভ সার্ভার অবস্থা ও স্কিমা মালিকানা
+mysqlTables,Tables,টেবিল
+mysqlUnavailable,MySQL telemetry is unavailable,MySQL টেলিমেট্রি উপলব্ধ নেই
+mysqlUptime,Uptime,আপটাইম
+mysqlVersion,Version,সংস্করণ
+nacos,Nacos,Nacos
+nacos8848,Nacos 8848,Nacos 8848
+nacos8848RegistryHeartbeatImpl,Nacos 8848 registry + heartbeat,Nacos 8848 রেজিস্ট্রি + হার্টবিট
+nacosConfigHotRefresh,Nacos config hot refresh,Nacos কনফিগ হট রিফ্রেশ
+nacosConfigRefreshscopeImpl,Nacos Config + @RefreshScope,Nacos Config + @RefreshScope
+nacosCoordinates,dataId {dataId} · group {group},dataId {dataId} · group {group}
+nacosPublishFailed,Nacos publish failed,Nacos-এ প্রকাশ ব্যর্থ হয়েছে
+navAi,AI Dispatcher,এআই ডিসপ্যাচার
+navArchitecture,Architecture,আর্কিটেকচার
+navBilling,Billing,বিলিং
+navBillingCaption,Charges and settlement,চার্জ ও নিষ্পত্তি
+navGovernance,Governance Lab,গভর্নেন্স ল্যাব
+navLiveYard,Live yard,লাইভ ইয়ার্ড
+navOperations,Operations,পরিচালনা
+navServiceRegistry,Service registry,সার্ভিস রেজিস্ট্রি
+navSpringCloud,Spring Cloud,Spring Cloud
+newOrder,New order,নতুন অর্ডার
+noBooking,no booking,কোনো বুকিং নেই
+noContainersMatch,No containers match,কোনো কন্টেইনার মেলেনি
+noDispatchOrdersYet,No dispatch orders yet,এখনও কোনো ডিসপ্যাচ অর্ডার নেই
+noDriversInThisState,No drivers in this state,এই অবস্থায় কোনো চালক নেই
+noExpiry,No expiry,মেয়াদ নেই
+noGovernanceSnapshot,No governance snapshot,কোনো গভর্নেন্স স্ন্যাপশট নেই
+noInYardContainersAvailableCompleteOrCancel,No IN_YARD containers available. Complete or cancel an order first.,কোনো IN_YARD কন্টেইনার উপলব্ধ নেই। আগে একটি অর্ডার সম্পন্ন বা বাতিল করুন।
+noNotifications,No notifications yet,এখনও কোনো বিজ্ঞপ্তি নেই
+noQualifiedDriverCurrentlyHasCapacity,No qualified driver currently has capacity.,বর্তমানে কোনো যোগ্য চালকের ধারণক্ষমতা নেই।
+noRequestBlocked,No request was blocked,কোনো অনুরোধ ব্লক হয়নি
+normal,Normal,স্বাভাবিক
+normalMode,Normal,স্বাভাবিক
+noRouteDefinitionsRead,No route definitions read,কোনো রুট ডেফিনিশন পড়া হয়নি
+noServicesRegistered,No services registered,কোনো সার্ভিস নিবন্ধিত নেই
+notDeployed,not deployed,ডিপ্লয় করা হয়নি
+notificationAllRead,All caught up,সব পড়া হয়েছে
+notifications,Notifications,বিজ্ঞপ্তি
+notificationServiceRole,Role-targeted notifications,ভূমিকা-ভিত্তিক বিজ্ঞপ্তি
+notificationsUnavailable,Notifications unavailable,বিজ্ঞপ্তি পরিষেবা উপলব্ধ নয়
+notificationUnread,{count} unread,{count}টি অপঠিত
+noTransitions,"No transitions yet. Choose Slow, then send 6 probes.","এখনও কোনো পরিবর্তন নেই। ধীর বেছে নিন, তারপর 6টি প্রোব পাঠান।"
+noTransitionsYetChooseSlowThenSend6,"No transitions yet. Choose Slow, then send 6 probes.","এখনও কোনো পরিবর্তন নেই। ধীর বেছে নিন, তারপর 6টি প্রোব পাঠান।"
+observableGovernance,Observable governance,পর্যবেক্ষণযোগ্য গভর্নেন্স
+offDuty,Off duty,ডিউটির বাইরে
+oneClosedLoopWorkspaceForYardInventoryDriver,"One closed-loop workspace for yard inventory, driver readiness and gate-out dispatch —
+          orchestrated across Spring Cloud microservices with visible governance at every hop.","ইয়ার্ড ইনভেন্টরি, চালকের প্রস্তুতি ও গেট-আউট ডিসপ্যাচের জন্য এক ক্লোজড-লুপ ওয়ার্কস্পেস —
+          প্রতিটি ধাপে দৃশ্যমান গভর্নেন্সসহ Spring Cloud মাইক্রোসার্ভিসে অর্কেস্ট্রেট করা।"
+oneDispatchTouchesTwoServicesProof,One dispatch touches two services,একটি ডিসপ্যাচ দুটি সার্ভিস স্পর্শ করে
+oneRequestSixServicesThreeGovernanceLayers,One request. Six services. Three governance layers.,এক অনুরোধ। ছয় সার্ভিস। তিনটি গভর্নেন্স স্তর।
+oneSchemaPerService,one schema per service,প্রতি সার্ভিসে একটি স্কিমা
+onTrip,On trip,যাত্রায়
+open,Open,খুলুন
+openfeignClaimsDriver,OpenFeign claims driver,OpenFeign চালক দাবি করে
+openfeignResolvesInstancesThroughNacosAndSpringCloud,"; OpenFeign resolves instances through Nacos and Spring Cloud LoadBalancer;
+            Caffeine serves repeated reads; H2 persists the closed loop.","; OpenFeign Nacos ও Spring Cloud LoadBalancer-এর মাধ্যমে ইনস্ট্যান্স সমাধান করে;
+            Caffeine বারবার রিড পরিবেশন করে; H2 ক্লোজড লুপ সংরক্ষণ করে।"
+openfeignResultUnwrappingImpl,OpenFeign + Result unwrapping,OpenFeign + Result আনর্যাপিং
+openfeignSentinelMysql,OpenFeign · Sentinel · MySQL,OpenFeign · Sentinel · MySQL
+openNavigation,Open navigation,নেভিগেশন খুলুন
+operations,Operations,পরিচালনা
+operator,operator,অপারেটর
+operatorFallback,Operator,অপারেটর
+operatorId,Operator ID,অপারেটর ID
+operatorRemarks,Operator remarks,অপারেটরের মন্তব্য
+optional,optional,ঐচ্ছিক
+orchestration,Orchestration,অর্কেস্ট্রেশন
+order,Order,অর্ডার
+outageSimulated,Outage simulated,বিভ্রাট সিমুলেট করা হয়েছে
+outageSimulatedHint,Dispatch fails into the fallback before any remote call,কোনো রিমোট কলের আগেই ডিসপ্যাচ ফলব্যাকে ব্যর্থ হয়
+ownerService,Owner service,মালিক সার্ভিস
+pageAi,AI Dispatcher,এআই ডিসপ্যাচার
+pageArchitecture,Architecture Map,আর্কিটেকচার ম্যাপ
+pageBilling,Billing Ledger,বিলিং খতিয়ান
+pageControlTower,Control Tower,কন্ট্রোল টাওয়ার
+pageGovernance,Governance Lab,গভর্নেন্স ল্যাব
+pageOperations,Live Operations,লাইভ পরিচালনা
+pageSignIn,Operator Sign-in,অপারেটর সাইন-ইন
+partialGovernanceTelemetry,Partial governance telemetry,আংশিক গভর্নেন্স টেলিমেট্রি
+passQps,pass QPS,পাস QPS
+passQps2,Pass QPS,পাস QPS
+password,Password,পাসওয়ার্ড
+pickAnySeededContainerEG,Pick any seeded container (e.g.,যেকোনো সিড করা কন্টেইনার বেছে নিন (যেমন
+port,Port,পোর্ট
+portContainer,container :{port},কন্টেইনার :{port}
+portDispatch,dispatch :{port},ডিসপ্যাচ :{port}
+portDriver,driver :{port},চালক :{port}
+portLogisticsOperationsPlatform,Port & logistics operations platform,বন্দর ও লজিস্টিকস পরিচালনা প্ল্যাটফর্ম
+ports,Ports,পোর্ট
+preFlightSummary,Pre-flight summary,প্রি-ফ্লাইট সারসংক্ষেপ
+presentation,Presentation,প্রেজেন্টেশন
+priority,Priority,অগ্রাধিকার
+prioritySuffix,{priority} priority,{priority} অগ্রাধিকার
+prioritySurcharge,Priority surcharge,অগ্রাধিকার সারচার্জ
+probedAt,probed {time},{time}-এ প্রোব করা হয়েছে
+probeFailMessage,Each probe throws immediately to exercise the exception path.,ব্যতিক্রম পথ পরীক্ষা করতে প্রতিটি প্রোব সাথে সাথে এক্সসেপশন ছোড়ে।
+probeMode,Probe mode,প্রোব মোড
+probeModeLabel,· probe mode {mode},· প্রোব মোড {mode}
+probeModeSlow,Slow 300 ms,ধীর 300 ms
+probeModeTitle,Probe mode: {mode},প্রোব মোড: {mode}
+probeNormalMessage,"Probes are fast again, so a half-open breaker can close.","প্রোব আবার দ্রুত, তাই হাফ-ওপেন ব্রেকার বন্ধ হতে পারে।"
+probePassed,Probe passed,প্রোব পাস করেছে
+probeRegistry,Probe registry,প্রোব রেজিস্ট্রি
+probeRejected,Probe rejected,প্রোব প্রত্যাখ্যাত
+probeSlowMessage,"Each probe now sleeps 300 ms, above the 150 ms rule.","প্রতিটি প্রোব এখন 300 ms ঘুমায়, যা 150 ms নিয়মের চেয়ে বেশি।"
+probesPassed,{times} probes passed,{times}টি প্রোব পাস করেছে
+probesRejected,{blocked}/{times} probes rejected by the open breaker,ওপেন ব্রেকার {times}টি প্রোবের মধ্যে {blocked}টি প্রত্যাখ্যান করেছে
+probeThrew,Probe threw,প্রোব এক্সসেপশন ছুড়েছে
+productionDemo,PRODUCTION DEMO,প্রোডাকশন ডেমো
+protocol,Protocol,প্রোটোকল
+protocolDiscovery,Nacos discovery,Nacos ডিসকভারি
+protocolFeign,OpenFeign,OpenFeign
+protocolHttp,HTTP lb://,HTTP lb://
+protocolHttps,HTTPS,HTTPS
+protocolJdbc,JDBC,JDBC
+protocolSentinel,Sentinel,Sentinel
+publishAndWatchMessageChangeProof,Publish and watch message change,প্রকাশ করুন ও বার্তার পরিবর্তন দেখুন
+publishedToNacos,Published to Nacos,Nacos-এ প্রকাশিত
+publishReturned,Publish returned {status},প্রকাশ {status} ফেরত দিয়েছে
+publishToDataidWatchBothInstancesReact,"Publish to dataId, watch both instances react","dataId-এ প্রকাশ করুন, দুই ইনস্ট্যান্সের প্রতিক্রিয়া দেখুন"
+publishToNacosRefresh,Publish to Nacos & refresh,Nacos-এ প্রকাশ করুন ও রিফ্রেশ করুন
+qualificationCapacity,Qualification · capacity,যোগ্যতা · ধারণক্ষমতা
+qualifiedCount,{count} qualified,{count}টি যোগ্য
+rateLimitTheRealDispatchFlowTriggerA,"Rate-limit the real dispatch flow, trigger a fallback, inspect Caffeine cache hits and push a Nacos config change — all without restarting a single service.","প্রকৃত ডিসপ্যাচ প্রবাহে রেট লিমিট দিন, ফলব্যাক চালু করুন, Caffeine ক্যাশ হিট দেখুন এবং একটি Nacos কনফিগ পরিবর্তন পাঠান — একটিও সার্ভিস রিস্টার্ট না করেই।"
+reactiveEdgeServletCore,"Reactive edge, servlet core","রিঅ্যাক্টিভ এজ, সার্ভলেট কোর"
+realH2PersistenceWithAutomaticSeedData,Real MySQL 8 persistence with automatic seed data,স্বয়ংক্রিয় সিড ডেটাসহ প্রকৃত MySQL 8 পারসিসটেন্স
+reason,Reason,কারণ
+reasonInjected,Reason injected,কারণ ইনজেক্ট করা হয়েছে
+refresh,Refresh,রিফ্রেশ
+refreshScopeMessage,@RefreshScope proxy received the Nacos push.,@RefreshScope প্রক্সি Nacos পুশ পেয়েছে।
+registered,registered,নিবন্ধিত
+registeredInstances,registered instances,নিবন্ধিত ইনস্ট্যান্স
+registryConfig,registry + config,রেজিস্ট্রি + কনফিগ
+registryViewUnavailable,Registry view unavailable,রেজিস্ট্রি ভিউ উপলব্ধ নেই
+removeRule,Remove rule,নিয়ম সরান
+repeatTheProbeToSeeTheReadStay,".
+              Repeat the probe to see the read stay warm on the same instance through","।
+              একই ইনস্ট্যান্সে রিড উষ্ণ থাকতে দেখতে প্রোবটি আবার চালান"
+reProbeStack,Re-probe stack,স্ট্যাক আবার প্রোব করুন
+requiredClearance,Required clearance,প্রয়োজনীয় ক্লিয়ারেন্স
+reserved,Reserved,সংরক্ষিত
+reset,Reset,রিসেট
+resetDemoData,Reset demo data,ডেমো ডেটা রিসেট করুন
+resetFailed,Reset failed,রিসেট ব্যর্থ হয়েছে
+resource,Resource,রিসোর্স
+resourceLabel,Resource,রিসোর্স
+retry,Retry,আবার চেষ্টা করুন
+role,Role,ভূমিকা
+roleAdmin,Administrator,প্রশাসক
+roleOperations,Operations,পরিচালনা
+roleOperator,Operator,অপারেটর
+roleSupervisor,Supervisor,সুপারভাইজার
+roundRobin,round-robin,রাউন্ড-রবিন
+roundTrip,{elapsed} ms round trip,{elapsed} ms রাউন্ড ট্রিপ
+route,Route,রুট
+routeMeta,{consignee} · {distance} km,{consignee} · {distance} কিমি
+routesCount,{count} routes,{count}টি রুট
+routeSuffix,route,রুট
+ruleAppliedLive,Rule applied live to createDispatchOrder. No restart required.,createDispatchOrder-এ নিয়ম লাইভ প্রয়োগ হয়েছে। রিস্টার্টের প্রয়োজন নেই।
+ruleAvgRt,Avg RT >,গড় RT >
+ruleChangesAreInMemoryAndInstant,· rule changes are in-memory and instant.,· নিয়ম পরিবর্তন ইন-মেমরি ও তাৎক্ষণিক।
+ruleDisabled,Rule disabled,নিয়ম নিষ্ক্রিয়
+ruleMinCalls,Min,সর্বনিম্ন
+ruleOpen,Open,ওপেন
+ruleSlowRatio,Slow ratio ≥,ধীর অনুপাত ≥
+runProbe,Run probe,প্রোব চালান
+runtimeChain,Runtime chain,রানটাইম চেইন
+runtimeTopology,Runtime topology,রানটাইম টপোলজি
+schema,Schema,স্কিমা
+sealCheckEscortRequirementGateLane,"Seal check, escort requirement, gate lane…","সিল যাচাই, এসকর্ট প্রয়োজন, গেট লেন…"
+searchContainerBayOwner,"Search container, bay, owner…","কন্টেইনার, বে, মালিক খুঁজুন…"
+secondsShort,s,সেকেন্ড
+secureOperatorChannel,Secure operator channel,নিরাপদ অপারেটর চ্যানেল
+selectAContainerToSeeWeightAndClearance,Select a container to see weight and clearance checks.,ওজন ও ক্লিয়ারেন্স যাচাই দেখতে একটি কন্টেইনার নির্বাচন করুন।
+selectADriverToSeeQualificationAndLoad,Select a driver to see qualification and load capacity.,যোগ্যতা ও লোড ধারণক্ষমতা দেখতে একজন চালক নির্বাচন করুন।
+selectAnAvailableDriver,Select an available driver,উপলব্ধ চালক নির্বাচন করুন
+selectAnInYardContainer,Select an in-yard container,ইয়ার্ডে থাকা কন্টেইনার নির্বাচন করুন
+send1Probe,Send 1 probe,1টি প্রোব পাঠান
+send6Probes,Send 6 probes,6টি প্রোব পাঠান
+sendOneProbe,Send 1 probe,1টি প্রোব পাঠান
+sendSixProbes,Send 6 probes,6টি প্রোব পাঠান
+sentinel,Sentinel,Sentinel
+sentinelFallbackChaosToggleImpl,Sentinel fallback + chaos toggle,Sentinel ফলব্যাক + কেওস টগল
+sentinelFlowControl,Sentinel flow control,Sentinel ফ্লো কন্ট্রোল
+sentinelGuards,Sentinel guards,Sentinel গার্ড
+sentinelNacosCacheAndLoadBalancerProbes,"Sentinel, Nacos, cache and load-balancer probes","Sentinel, Nacos, ক্যাশ ও লোড-ব্যালেন্সার প্রোব"
+sentinelProbeFailed,Sentinel probe failed,Sentinel প্রোব ব্যর্থ হয়েছে
+sentinelProtects,Sentinel protects,Sentinel সুরক্ষা দেয়
+sentinelQpsSet,Sentinel QPS set to {qps},Sentinel QPS {qps}-এ সেট হয়েছে
+sentinelRuleRemoved,Sentinel rule removed,Sentinel নিয়ম সরানো হয়েছে
+sentinelRulesChaosInjectionCacheStatisticsAndBody,"Sentinel rules, chaos injection, cache statistics and Nacos publishing are exposed as endpoints, so the defense demo is reproducible, not a slide deck claim.","Sentinel নিয়ম, কেওস ইনজেকশন, ক্যাশ পরিসংখ্যান ও Nacos প্রকাশ এন্ডপয়েন্ট হিসেবে উন্মুক্ত, তাই প্রতিরক্ষা ডেমো স্লাইডের দাবি নয়, পুনরুৎপাদনযোগ্য।"
+sentinelSentinelresourceQpsRuleImpl,Sentinel @SentinelResource QPS rule,Sentinel @SentinelResource QPS নিয়ম
+servedByContainerInstance,Served by container instance,কন্টেইনার ইনস্ট্যান্স পরিবেশন করে
+service,Service,সার্ভিস
+serviceDiscovery,Service discovery,সার্ভিস ডিসকভারি
+serviceFeePreview,Service fee preview,সার্ভিস ফি প্রিভিউ
+serviceKind,service,সার্ভিস
+serviceRegistryGatewayRoutes,Service registry & gateway routes,সার্ভিস রেজিস্ট্রি ও গেটওয়ে রুট
+serviceRouting,Service routing,সার্ভিস রাউটিং
+servicesCount,{count} services,{count}টি সার্ভিস
+servicesLiveCount,{count} services live,{count}টি সার্ভিস লাইভ
+session,Session,সেশন
+sharedInfrastructure,shared infrastructure,শেয়ার্ড ইনফ্রাস্ট্রাকচার
+sharedLibraryResultJwtDtosExceptionHandler,"Shared library · Result, JWT, DTOs, exception handler","শেয়ার্ড লাইব্রেরি · Result, JWT, DTOs, এক্সসেপশন হ্যান্ডলার"
+shiftADay,Shift A · Day,শিফট A · দিন
+showPassword,Show password,পাসওয়ার্ড দেখান
+signInFailed,Sign-in failed,সাইন-ইন ব্যর্থ হয়েছে
+signInToTheControlTowerYourJwt,Sign in to the control tower. Your JWT is issued by,কন্ট্রোল টাওয়ারে সাইন ইন করুন। আপনার JWT ইস্যু করে
+signOut,Sign out,সাইন আউট
+slow300,Slow 300 ms,ধীর 300 ms
+slow300Ms,Slow 300 ms,ধীর 300 ms
+slowRatio,Slow ratio ≥,ধীর অনুপাত ≥
+solidArrowsSynchronousCallDashedSharedDependency,solid arrows = synchronous call · dashed = shared dependency,গাঢ় তির = সিঙ্ক্রোনাস কল · ড্যাশ = শেয়ার্ড নির্ভরতা
+soNoYardStateIsConsumedWhileThe,", so no yard state is consumed while the flow rule is exercised.",", ফলে ফ্লো নিয়ম পরীক্ষার সময় কোনো ইয়ার্ড অবস্থা ক্ষয় হয় না।"
+soThe429And503DemosKeepTheir,", so the 429 and 503 demos keep their behaviour. After the 8 s window the next call shows HALF_OPEN.",", তাই 429 ও 503 ডেমো তাদের আচরণ ধরে রাখে। 8 সেকেন্ডের উইন্ডোর পরে পরবর্তী কল HALF_OPEN দেখায়।"
+spec,Spec,স্পেক
+specDry,Dry,শুকনো
+specFlatRack,Flat rack,ফ্ল্যাট র্যাক
+specOpenTop,Open top,খোলা ছাদ
+specReefer,Reefer,রেফার
+specTank,Tank,ট্যাংক
+springCache,Spring Cache,Spring Cache
+springCacheCaffeineImpl,Spring Cache + Caffeine,Spring Cache + Caffeine
+springCloudCapabilityLab,Spring Cloud capability lab,Spring Cloud সক্ষমতা ল্যাব
+springCloudGatewayJwtGlobalfilterImpl,"Spring Cloud Gateway, JWT GlobalFilter","Spring Cloud Gateway, JWT GlobalFilter"
+springCloudGatewayRunsOnWebfluxAndBody,"Spring Cloud Gateway runs on WebFlux and validates JWTs without a shared session, while business services stay on Spring MVC for familiar MyBatis-Plus transactions.","Spring Cloud Gateway WebFlux-এ চলে এবং শেয়ার্ড সেশন ছাড়াই JWT যাচাই করে, অন্যদিকে বিজনেস সার্ভিসগুলো পরিচিত MyBatis-Plus লেনদেনের জন্য Spring MVC-তেই থাকে।"
+springCloudGatewayWebflux,Spring Cloud Gateway · WebFlux,Spring Cloud Gateway · WebFlux
+springCloudLoadbalancerLbRoutesImpl,"Spring Cloud LoadBalancer, lb:// routes","Spring Cloud LoadBalancer, lb:// রুট"
+state,State,অবস্থা
+stateBlocked,state {state} · {blocked}/{total} blocked,অবস্থা {state} · {total}টির মধ্যে {blocked}টি ব্লক
+stateless,Stateless,স্টেটলেস
+statelessHs256VerificationIdentityForwardedAsXDetail,"Stateless HS256 verification, identity forwarded as X-User-* headers. OPTIONS is never blocked.","স্টেটলেস HS256 যাচাই, পরিচয় X-User-* হেডার হিসেবে ফরওয়ার্ড হয়। OPTIONS কখনো ব্লক হয় না।"
+stateNow,State is now {state}.,অবস্থা এখন {state}।
+stateTransitionsCommit,State transitions commit,অবস্থা পরিবর্তন কমিট হয়
+status,Status,অবস্থা
+statusAvailable,Available,উপলব্ধ
+statusCancelled,Cancelled,বাতিল হয়েছে
+statusCleared,Cleared,ছাড়প্রাপ্ত
+statusCompleted,Completed,সম্পন্ন
+statusConfirmed,Confirmed,নিশ্চিত
+statusDispatched,Dispatched,ডিসপ্যাচ করা হয়েছে
+statusHold,On hold,হোল্ড
+statusInspection,Inspection,পরিদর্শন
+statusInYard,In yard,ইয়ার্ডে
+statusMaintenance,Maintenance,রক্ষণাবেক্ষণ
+statusMaxWeightAndClearanceAreValidatedDetail,"Status, max weight and clearance are validated before the box leaves IN_YARD.","বক্সটি IN_YARD ছাড়ার আগে অবস্থা, সর্বোচ্চ ওজন ও ক্লিয়ারেন্স যাচাই করা হয়।"
+statusOffDuty,Off duty,ডিউটির বাইরে
+statusOnTrip,On trip,যাত্রায়
+statusPaid,Paid,পরিশোধিত
+statusPending,Pending,মুলতুবি
+statusProposed,Proposed,প্রস্তাবিত
+statusRejected,Rejected,প্রত্যাখ্যাত
+statusReserved,Reserved,সংরক্ষিত
+statusSuspended,Suspended,স্থগিত
+statusUnknown,Unknown,অজানা
+statusUp,Up,চালু
+statusVoid,Void,বাতিল
+suspended,Suspended,স্থগিত
+switchTheRosterFilterToSeeTheFull,Switch the roster filter to see the full crew.,পুরো ক্রু দেখতে রোস্টার ফিল্টার বদলান।
+syncCall,Synchronous call,সিঙ্ক্রোনাস কল
+systemDesignC4Inspired,System design · C4-inspired,সিস্টেম ডিজাইন · C4 অনুপ্রাণিত
+tagBusiness,Business,বিজনেস
+tagConfig,Config,কনফিগ
+tagDegradeRule,Degrade rule,ডিগ্রেড নিয়ম
+tagFallback,Fallback,ফলব্যাক
+tagFeign,Feign,Feign
+tagFlowRule,Flow rule,ফ্লো নিয়ম
+tagGateway,Gateway,গেটওয়ে
+tagMysql,MySQL 8,MySQL 8
+tagObservability,Observability,অবজার্ভেবিলিটি
+tagSecurity,Security,নিরাপত্তা
+tagSpringCache,Spring Cache,Spring Cache
+tapToFill,tap to fill,পূরণ করতে ট্যাপ করুন
+targetQps,Target QPS,লক্ষ্য QPS
+techAgent,OpenFeign · OpenAI-compatible,OpenFeign · OpenAI-সামঞ্জস্যপূর্ণ
+techAuditTrail,OpenFeign · MySQL 8 · best effort,OpenFeign · MySQL 8 · সর্বোচ্চ প্রচেষ্টা
+techCustomsGate,OpenFeign · MySQL 8,OpenFeign · MySQL 8
+techI18n,MySQL 8 · Caffeine · plain HTTP LLM,MySQL 8 · Caffeine · সাধারণ HTTP LLM
+techJwtBcrypt,JWT · BCrypt,JWT · BCrypt
+techMybatisCaffeine,MyBatis-Plus · MySQL 8 · Caffeine,MyBatis-Plus · MySQL 8 · Caffeine
+techNotification,OpenFeign · MySQL 8 · i18n rendering,OpenFeign · MySQL 8 · i18n রেন্ডারিং
+techOpenfeignMysql,OpenFeign · MySQL 8,OpenFeign · MySQL 8
+techOpenfeignSentinel,OpenFeign · Sentinel,OpenFeign · Sentinel
+techSpringCloudGateway,Spring Cloud Gateway,Spring Cloud Gateway
+theDispatchOrchestratorClaimsDriverCapacityFirstBody,"The dispatch orchestrator claims driver capacity first, gates the container second, and releases remote state if persistence fails — a pragmatic saga.","ডিসপ্যাচ অর্কেস্ট্রেটর প্রথমে চালকের ধারণক্ষমতা দাবি করে, এরপর কন্টেইনার গেট করে, আর পারসিসটেন্স ব্যর্থ হলে রিমোট অবস্থা মুক্ত করে — একটি বাস্তববাদী সাগা।"
+theFallbackMessageConfirmsNoOrderWasCreated,",
+              the fallback message confirms no order was created, and container/driver state stays untouched.",",
+              ফলব্যাক বার্তা নিশ্চিত করে যে কোনো অর্ডার তৈরি হয়নি, আর কন্টেইনার/চালকের অবস্থা অপরিবর্তিত থাকে।"
+theGatewayAnsweredButTheRegistryReturnedNo,"The gateway answered, but the registry returned no services. Start the stack and probe again.","গেটওয়ে উত্তর দিয়েছে, কিন্তু রেজিস্ট্রি কোনো সার্ভিস ফেরত দেয়নি। স্ট্যাক চালু করে আবার প্রোব করুন।"
+theGatewayIsReachableButTheRouteLocator,The gateway is reachable but the route locator returned nothing. Check,"গেটওয়ে পৌঁছানো যায়, কিন্তু রুট লোকেটর কিছু ফেরত দেয়নি। যাচাই করুন"
+theResultCarriesTheServingPortsOfDetail,The result carries the serving ports of all three services for verifiable load balancing.,"ফলাফলে তিনটি সার্ভিসেরই পরিবেশনকারী পোর্ট থাকে, ফলে লোড ব্যালেন্সিং যাচাইযোগ্য হয়।"
+theServicesAnsweredWithAnEmptyPayloadProbe,The services answered with an empty payload. Probe the stack again.,সার্ভিসগুলো খালি পেলোড দিয়ে উত্তর দিয়েছে। স্ট্যাক আবার প্রোব করুন।
+throttleTo1Qps,Throttle to 1 QPS,1 QPS-এ থ্রটল করুন
+throughOpenfeignCompensationCalls,through OpenFeign compensation calls.,OpenFeign ক্ষতিপূরণ কলের মাধ্যমে।
+to,to,থেকে
+toastCancellationRejected,Cancellation rejected,বাতিল প্রত্যাখ্যাত
+toastCompletionRejected,Completion rejected,সম্পন্নকরণ প্রত্যাখ্যাত
+toastDispatchConfirmed,Dispatch {orderNo} confirmed,ডিসপ্যাচ {orderNo} নিশ্চিত
+toastDispatchConfirmedMessage,Container {containerNo} → driver {driver} · {elapsed} ms,কন্টেইনার {containerNo} → চালক {driver} · {elapsed} ms
+toastLiveDetailUnavailable,Live detail unavailable,লাইভ বিবরণ উপলব্ধ নেই
+toastOrderCancelled,Order cancelled,অর্ডার বাতিল হয়েছে
+toastOrderCancelledMessage,Container returned to yard and driver released.,কন্টেইনার ইয়ার্ডে ফিরেছে এবং চালক মুক্ত হয়েছে।
+toastOrderCompleted,Order {orderNo} completed,অর্ডার {orderNo} সম্পন্ন
+toastOrderCompletedMessage,Driver capacity released back to the pool.,চালকের ধারণক্ষমতা আবার পুলে ফেরত দেওয়া হয়েছে।
+toastPartialRefresh,Partial data refresh,আংশিক ডেটা রিফ্রেশ
+toastPartialRefreshMessage,{count} service response(s) failed. Retry once the stack is healthy.,{count}টি সার্ভিস প্রতিক্রিয়া ব্যর্থ হয়েছে। স্ট্যাক সুস্থ হলে আবার চেষ্টা করুন।
+total,Total,মোট
+totalRequests,Total requests,মোট অনুরোধ
+transitionLog,Transition log,অবস্থা পরিবর্তনের লগ
+translateButton,Translate,অনুবাদ
+translateCached,cached,ক্যাশে
+translateCacheStats,{messages} templates · {cached} cached translations,{messages}টি টেমপ্লেট · {cached}টি ক্যাশে করা অনুবাদ
+translateCardSubtitle,"Plain-HTTP LLM call, cached by text hash and target language","সাধারণ HTTP LLM কল, টেক্সট হ্যাশ ও লক্ষ্য ভাষা অনুযায়ী ক্যাশে"
+translateCardTitle,Translate a sentence,একটি বাক্য অনুবাদ করুন
+translateFallback,LLM unavailable — the original text was returned.,LLM উপলব্ধ নয় — মূল লেখা ফেরত দেওয়া হয়েছে।
+translateInputLabel,Sentence,বাক্য
+translateLlmMode,Translated by the language model,ভাষা মডেল দ্বারা অনুবাদিত
+translateOriginal,Original,মূল
+translateOutput,Translation,অনুবাদ
+translateSampleText,The crane will move the container to bay 7 at 22:00.,ক্রেনটি 22:00-এ কন্টেইনারটি 7 নম্বর বে-তে নিয়ে যাবে।
+translateTag,i18n,ভাষা
+translateTargetLabel,Target language,লক্ষ্য ভাষা
+translateUnavailable,Translation service unavailable: {message},অনুবাদ পরিষেবা উপলব্ধ নয়: {message}
+tryADifferentStatusClearTheSearchOr,"Try a different status, clear the search, or refresh the yard dataset.","অন্য অবস্থা চেষ্টা করুন, সার্চ মুছুন, বা ইয়ার্ড ডেটাসেট রিফ্রেশ করুন।"
+twoContainerInstancesOneDatabase,"Two container instances, one database","দুটি কন্টেইনার ইনস্ট্যান্স, একটি ডেটাবেস"
+unifiedGateway,Unified gateway,একীভূত গেটওয়ে
+unitsCount,{count} units,{count}টি ইউনিট
+urgent180,Urgent (+¥180),জরুরি (+¥180)
+utf8mb4IdempotentSeed,"utf8mb4, idempotent seed","utf8mb4, আইডেম্পোটেন্ট সিড"
+v100,v1.0.0,v1.0.0
+validUntil,Valid until {date},{date} পর্যন্ত বৈধ
+view,View →,দেখুন →
+vue3SpaSendsAuthorizationBearerJwtDetail,Vue 3 SPA sends Authorization: Bearer <JWT> to 127.0.0.1:8081.,Vue 3 SPA 127.0.0.1:8081-এ Authorization: Bearer <JWT> পাঠায়।
+vue3ViteHashRouter,Vue 3 · Vite · hash router,Vue 3 · Vite · হ্যাশ রাউটার
+waitAndProbe,Wait 9 s and probe,"9 সেকেন্ড অপেক্ষা করুন, তারপর প্রোব করুন"
+warmRead,Warm read,উষ্ণ রিড
+weight,Weight,ওজন
+welcomeAboard,"Welcome aboard, {name}","স্বাগতম, {name}"
+welcomeMessage,JWT issued by {issuer}. Routing through gateway 8081.,JWT ইস্যু করেছে {issuer}। গেটওয়ে 8081 দিয়ে রাউটিং হচ্ছে।
+whatHappensAfterYouPressConfirmGateOut,"What happens after you press ""Confirm gate-out""","আপনি ""গেট-আউট নিশ্চিত করুন"" চাপার পর কী ঘটে"
+yardAuthService,yard-auth-service,yard-auth-service
+yardCloud,yard-cloud,yard-cloud
+yardCommonIsALibrary,"yard-common is a library, not a deployable","yard-common একটি লাইব্রেরি, ডিপ্লয়যোগ্য নয়"
+yardContainerService,yard-container-service,yard-container-service
+yardDensityUnderControlTwoBerthWindowsOpen,Yard density under control. Two berth windows open.,ইয়ার্ডের ঘনত্ব নিয়ন্ত্রণে। দুটি বার্থ উইন্ডো খোলা।
+yardDispatchService,yard-dispatch-service,yard-dispatch-service
+yardDriverService,yard-driver-service,yard-driver-service
+yardFallback,Yard,ইয়ার্ড
+yardGateService,yard-gate-service,yard-gate-service
+yardInventory,Yard inventory,ইয়ার্ড ইনভেন্টরি
+yardosControlTower,YARDOS Control Tower,YARDOS কন্ট্রোল টাওয়ার
+yardruntimeconfigIs,YardRuntimeConfig is,YardRuntimeConfig হলো
