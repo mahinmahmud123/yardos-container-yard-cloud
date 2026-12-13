@@ -1,0 +1,9 @@
+target/
+node_modules/
+dist/
+logs/
+.run/
+data/
+*.jar
+.env
+*.zip
